@@ -1,4 +1,4 @@
-"""Erzeugt neu-in-1-14/, en/whats-new-1-14/, neu-in-1-13/, en/whats-new-1-13/, neu-in-1-12/, en/whats-new-1-12/, neu-in-1-11/, en/whats-new-1-11/, neu-in-1-10/, en/whats-new-1-10/, neu-in-1-9/, en/whats-new-1-9/, neu-in-1-8/, en/whats-new-1-8/, versionen/ und en/versions/ der Landingpage.
+"""Erzeugt neu-in-1-15/, en/whats-new-1-15/, neu-in-1-14/, en/whats-new-1-14/, neu-in-1-13/, en/whats-new-1-13/, neu-in-1-12/, en/whats-new-1-12/, neu-in-1-11/, en/whats-new-1-11/, neu-in-1-10/, en/whats-new-1-10/, neu-in-1-9/, en/whats-new-1-9/, neu-in-1-8/, en/whats-new-1-8/, versionen/ und en/versions/ der Landingpage.
 
 Aufruf: python3 -I build_pages.py <landingpage-repo> <asc_notes.json>
 Quelle der Detailseiten 1.2–1.11: deren eigenes <main> (Karten „Neu“/„Verbessert“/„Behoben“).
@@ -19,11 +19,11 @@ EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "Au
              "September", "October", "November", "December"]
 # Store-live-Daten (Produktstatus.md §3)
 RELEASES = {
-    "1.14": (27, 11), "1.13": (22, 11), "1.12": (15, 11), "1.11": (7, 11), "1.10": (3, 11), "1.9": (28, 10), "1.8": (17, 10), "1.7": (12, 10), "1.6": (7, 10), "1.5": (27, 9), "1.4": (25, 9), "1.3": (23, 9),
+    "1.15": (1, 12), "1.14": (27, 11), "1.13": (22, 11), "1.12": (15, 11), "1.11": (7, 11), "1.10": (3, 11), "1.9": (28, 10), "1.8": (17, 10), "1.7": (12, 10), "1.6": (7, 10), "1.5": (27, 9), "1.4": (25, 9), "1.3": (23, 9),
     "1.2": (14, 9), "1.1": (15, 8), "1.0": (6, 8), "0.9": (28, 7), "0.8": (24, 7),
     "0.7": (16, 7), "0.6": (12, 7), "0.5": (7, 7), "0.4": (1, 7),
 }
-DETAIL_PAGES = ["1.13", "1.12", "1.11", "1.10", "1.9", "1.8", "1.7", "1.6", "1.5", "1.4", "1.3", "1.2"]
+DETAIL_PAGES = ["1.14", "1.13", "1.12", "1.11", "1.10", "1.9", "1.8", "1.7", "1.6", "1.5", "1.4", "1.3", "1.2"]
 NOTE_ONLY = ["1.1", "1.0", "0.9", "0.8", "0.7", "0.6", "0.5", "0.4"]
 
 
@@ -1171,6 +1171,108 @@ def build_114(lang):
                 copyright=COPY_PLAY["en"])
 
 
+# ---------------------------------------------------------------- Neu in 1.15
+def build_115(lang):
+    """Texte aus AppStoreConnect.md §2/§3 (Versionshinweise 1.15, freigegeben 30.11.2026) und PlayStore.md
+    `changelog 25` (Android 1.15, freigegeben 30.11.2026). Android 1.15 seit 01.12.2026 bei Google Play,
+    dort neu auch die Auswahl der Farbschemen."""
+    if lang == "de":
+        body = f"""
+  <section class="card lead">
+    <h2>Worum es in diesem Update geht</h2>
+    <p>BookSafe 1.15 bringt den Status „Bestellt“ mit Liefertermin und macht deine Lesedurchgänge bearbeitbar. Beim Teilen zeigen exzellent bewertete Bücher jetzt fünf Sterne und das Exzellent-Siegel.</p>
+    <p>Dieselbe Version 1.15 liegt auch bei Google Play, seit dem 1. Dezember 2026. Auf Android kannst du damit jetzt ebenfalls zwischen den Farbschemen Booky, Nordic und Kintsugi wählen, jeweils hell und dunkel. Widgets und die Uhr gibt es auf Android nicht.</p>
+    <p>Diese Seite beschreibt die Änderungen ausführlicher, als es in die Versionshinweise im App Store passt.</p>
+    <p class="updated">Version 1.15 · im App Store und bei Google Play seit 1. Dezember 2026</p>
+  </section>
+
+  <section class="card">
+    <h2>Neu</h2>
+
+    <h3><span class="num">1</span>„Bestellt“ mit Liefertermin</h3>
+    <p>Hast du ein Buch von deiner Wunschliste bestellt, trägst du im Buch den Liefertermin ein. Die Wunschliste zählt bis zur Lieferung herunter, <strong>Heute</strong> und der Kalender zeigen den Termin, und am Liefertag fragt BookSafe, ob das Buch angekommen ist — mit <strong>„Ja, angekommen“</strong> wandert es in deine Bibliothek.</p>
+
+    <h3><span class="num">2</span>Lesedurchgänge bearbeiten</h3>
+    <p>Unter <strong>„Lesedurchgänge“</strong> im Buch öffnest du jeden Durchgang, änderst das Startdatum, bearbeitest seine Sitzungen oder löschst ihn — auf Wunsch mitsamt seinen Sitzungen.</p>
+  </section>
+
+  <section class="card">
+    <h2>Verbessert</h2>
+    <ul>
+      <li>Teilen: Exzellent bewertete Bücher zeigen jetzt in allen Designs fünf Sterne und das Exzellent-Siegel. Im Leseupdate stehen immer die Sterne vor der Bewertung, auch halbe.</li>
+      <li>Android: Farbschemen wählbar — Booky, Nordic und Kintsugi, jeweils hell und dunkel, in den Einstellungen</li>
+    </ul>
+    <p class="note">Dazu viele weitere Detailverbesserungen.</p>
+  </section>
+
+  <section class="card">
+    <h2>Ältere Versionen</h2>
+    <p>Was BookSafe seit Version 0.4 dazugelernt hat — vom Ausleih-Tracker über iCloud-Sync und die Apple Watch bis zu den Farbschemen —, steht gesammelt im Archiv. Die vorige Version, 1.14, steht dort ebenfalls. Zusammen zeigen die Versionen, was die App heute alles kann.</p>
+    <a class="archive-link" href="../versionen/">Zum Archiv der älteren Versionen →</a>
+  </section>
+
+{with_android(lang, good_to_know(lang, 1))}
+"""
+        return page(lang, path="neu-in-1-15/", depth=1,
+                    title="BookSafe — Neu in Version 1.15",
+                    description="Was BookSafe 1.15 neu bringt: „Bestellt“ mit Liefertermin und Erinnerung am Liefertag, Lesedurchgänge bearbeiten und löschen, fünf Sterne und Siegel beim Teilen.",
+                    og_title="BookSafe — Neu in Version 1.15",
+                    og_desc="„Bestellt“ mit Liefertermin, Lesedurchgänge, die du nachträglich bearbeiten kannst, und fünf Sterne beim Teilen.",
+                    alternates={"de": "neu-in-1-15/", "en": "en/whats-new-1-15/"},
+                    h1="Neu in Version 1.15",
+                    sub="Im App Store und bei Google Play seit 1. Dezember 2026",
+                    header_links='  <a class="home" href="../">← Zur Startseite</a>',
+                    body=body, extra_css=PLAY_CSS["de"],
+                    copyright=COPY_PLAY["de"])
+    body = f"""
+  <section class="card lead">
+    <h2>What this update is about</h2>
+    <p>BookSafe 1.15 adds the “Ordered” status with a delivery date and lets you edit your reads. When you share, books rated excellent now show five stars and the Excellent seal.</p>
+    <p>The same version 1.15 has been on Google Play since 1 December 2026. On Android you can now choose between the Booky, Nordic and Kintsugi color schemes too, each in light and dark. Android has no widgets and no watch.</p>
+    <p>This page describes the changes in more detail than fits into the App Store release notes.</p>
+    <p class="updated">Version 1.15 · on the App Store and Google Play since 1 December 2026</p>
+  </section>
+
+  <section class="card">
+    <h2>New</h2>
+
+    <h3><span class="num">1</span>“Ordered” with a delivery date</h3>
+    <p>Ordered a book from your wishlist? Add the delivery date in the book. Your wishlist counts down to the delivery, <strong>Today</strong> and the calendar show the date, and on delivery day BookSafe asks whether the book has arrived — tap <strong>“Yes, it’s here”</strong> and it moves into your library.</p>
+
+    <h3><span class="num">2</span>Edit your reads</h3>
+    <p>Under <strong>“Reads &amp; listens”</strong> in a book, open any read to change its start date, edit its sessions or delete it — together with its sessions if you like.</p>
+  </section>
+
+  <section class="card">
+    <h2>Improved</h2>
+    <ul>
+      <li>Sharing: books rated excellent now show five stars and the Excellent seal in every design. Your reading update always shows the stars before your rating, including half stars.</li>
+      <li>Android: choose your color scheme — Booky, Nordic and Kintsugi, each in light and dark, in Settings</li>
+    </ul>
+    <p class="note">Plus many further refinements.</p>
+  </section>
+
+  <section class="card">
+    <h2>Earlier versions</h2>
+    <p>What BookSafe has learned since version 0.4 — from the loan tracker and iCloud sync to the Apple Watch and the color schemes — is collected in the archive. The previous version, 1.14, is there too. Together, the versions show everything the app can do today.</p>
+    <a class="archive-link" href="../versions/">To the archive of earlier versions →</a>
+  </section>
+
+{with_android(lang, good_to_know(lang, 2))}
+"""
+    return page(lang, path="en/whats-new-1-15/", depth=2,
+                title="BookSafe — What’s new in version 1.15",
+                description="What BookSafe 1.15 adds: “Ordered” with a delivery date and a reminder on delivery day, editing and deleting your reads, five stars and the seal when sharing.",
+                og_title="BookSafe — What’s new in version 1.15",
+                og_desc="“Ordered” with a delivery date, reads you can edit afterwards, and five stars when you share.",
+                alternates={"de": "neu-in-1-15/", "en": "en/whats-new-1-15/"},
+                h1="What’s new in version 1.15",
+                sub="On the App Store and Google Play since 1 December 2026",
+                header_links='  <a class="home" href="../">← Back to the home page</a>',
+                body=body, extra_css=PLAY_CSS["en"],
+                copyright=COPY_PLAY["en"])
+
+
 # ---------------------------------------------------------------- Archiv
 def detail_content(lang, v):
     """Lead-Absatz + alle Inhaltskarten außer Lead und „Gut zu wissen“, eine Ebene tiefer."""
@@ -1275,7 +1377,7 @@ def build_archive(lang):
         lead = f"""  <section class="card lead">
     <h2>Was BookSafe alles kann</h2>
     <p>Hier stehen die Neuerungen aller früheren Versionen, von der neuesten zur ältesten. Zusammen zeigen sie, was in BookSafe steckt — vom Scannen und den Reihen über Ausleihen, Wunschliste und Statistik bis zu iCloud-Sync, Apple Watch und den Filmen im Jahresrückblick.</p>
-    <p>Jede Beschreibung gibt den Stand ihrer Version wieder; manches wurde seither weiter ausgebaut. Was die aktuelle Version bringt, steht auf der <a href="../neu-in-1-14/">Seite zu Version 1.14</a>. BookSafe für Android gibt es seit Version 1.12 bei Google Play; Android ist inzwischen ebenfalls bei Version 1.14. Dieses Archiv beschreibt die Versionen für iPhone, iPad und Apple Watch.</p>
+    <p>Jede Beschreibung gibt den Stand ihrer Version wieder; manches wurde seither weiter ausgebaut. Was die aktuelle Version bringt, steht auf der <a href="../neu-in-1-15/">Seite zu Version 1.15</a>. BookSafe für Android gibt es seit Version 1.12 bei Google Play; Android ist inzwischen ebenfalls bei Version 1.15. Dieses Archiv beschreibt die Versionen für iPhone, iPad und Apple Watch.</p>
     <nav class="version-nav" aria-label="Versionen">
 {nav}
     </nav>
@@ -1284,7 +1386,7 @@ def build_archive(lang):
         lead = f"""  <section class="card lead">
     <h2>Everything BookSafe can do</h2>
     <p>Here are the new features of every earlier version, newest first. Together they show what BookSafe has to offer — from scanning and series to loans, wishlist and statistics, all the way to iCloud sync, Apple Watch and the Year in Review films.</p>
-    <p>Each description reflects the state of its version; some things have been developed further since. What the current version brings is on the <a href="../whats-new-1-14/">version 1.14 page</a>. BookSafe for Android has been on Google Play since version 1.12; Android is on version 1.14 as well. This archive describes the versions for iPhone, iPad and Apple Watch.</p>
+    <p>Each description reflects the state of its version; some things have been developed further since. What the current version brings is on the <a href="../whats-new-1-15/">version 1.15 page</a>. BookSafe for Android has been on Google Play since version 1.12; Android is on version 1.15 as well. This archive describes the versions for iPhone, iPad and Apple Watch.</p>
     <nav class="version-nav" aria-label="Versions">
 {nav}
     </nav>
@@ -1301,26 +1403,28 @@ def build_archive(lang):
     body = "\n" + lead + "\n\n" + "\n\n".join(cards) + "\n\n" + store + "\n"
     if de:
         return page(lang, path="versionen/", depth=1, title="BookSafe — Ältere Versionen",
-                    description="Archiv aller früheren BookSafe-Versionen von 0.4 bis 1.13: was jede Version neu gebracht hat — und damit alles, was die App kann.",
+                    description="Archiv aller früheren BookSafe-Versionen von 0.4 bis 1.14: was jede Version neu gebracht hat — und damit alles, was die App kann.",
                     og_title="BookSafe — Ältere Versionen",
-                    og_desc="Alle früheren Versionen im Überblick: Neuerungen, Verbesserungen und Fehlerbehebungen von 0.4 bis 1.13.",
+                    og_desc="Alle früheren Versionen im Überblick: Neuerungen, Verbesserungen und Fehlerbehebungen von 0.4 bis 1.14.",
                     alternates={"de": "versionen/", "en": "en/versions/"},
-                    h1="Ältere Versionen", sub="Alles, was BookSafe von Version 0.4 bis 1.13 dazugelernt hat",
-                    header_links='  <a class="home" href="../neu-in-1-14/">← Neu in Version 1.14</a>',
+                    h1="Ältere Versionen", sub="Alles, was BookSafe von Version 0.4 bis 1.14 dazugelernt hat",
+                    header_links='  <a class="home" href="../neu-in-1-15/">← Neu in Version 1.15</a>',
                     body=body, extra_css=EXTRA_CSS + CSS_110 + CSS_112 + PLAY_CSS["de"],
                     copyright=COPY_PLAY["de"])
     return page(lang, path="en/versions/", depth=2, title="BookSafe — Earlier versions",
-                description="Archive of every earlier BookSafe version from 0.4 to 1.13: what each version added — and with it, everything the app can do.",
+                description="Archive of every earlier BookSafe version from 0.4 to 1.14: what each version added — and with it, everything the app can do.",
                 og_title="BookSafe — Earlier versions",
-                og_desc="All earlier versions at a glance: new features, improvements and fixes from 0.4 to 1.13.",
+                og_desc="All earlier versions at a glance: new features, improvements and fixes from 0.4 to 1.14.",
                 alternates={"de": "versionen/", "en": "en/versions/"},
-                h1="Earlier versions", sub="Everything BookSafe learned from version 0.4 to 1.13",
-                header_links='  <a class="home" href="../whats-new-1-14/">← What’s new in version 1.14</a>',
+                h1="Earlier versions", sub="Everything BookSafe learned from version 0.4 to 1.14",
+                header_links='  <a class="home" href="../whats-new-1-15/">← What’s new in version 1.15</a>',
                 body=body, extra_css=EXTRA_CSS + CSS_110 + CSS_112 + PLAY_CSS["en"],
                 copyright=COPY_PLAY["en"])
 
 
 OUT = {
+    "neu-in-1-15/index.html": build_115("de"),
+    "en/whats-new-1-15/index.html": build_115("en"),
     "neu-in-1-14/index.html": build_114("de"),
     "en/whats-new-1-14/index.html": build_114("en"),
     "neu-in-1-13/index.html": build_113("de"),

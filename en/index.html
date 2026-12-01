@@ -412,6 +412,80 @@
   }
   .feature li strong { color: var(--text); font-weight: 650; }
 
+  /* ---------- Farbschemen (1.14, auf der Startseite seit 1.15) ---------- */
+  /* Eigenes Band zwischen Hero und Duo, damit die Auswahl im Blick bleibt (Auftrag 01.12.2026).
+     Wie das Duo-Band AUSSERHALB von <main>: `.feature:nth-of-type(even)` zaehlt die
+     <section>-Geschwister in <main>. Je Schema ein Paar dunkel/hell (Heute-Tab, 720 x 1564). */
+  .schemes {
+    border-bottom: 1px solid var(--hairline);
+    padding: 76px 24px 72px;
+    text-align: center;
+  }
+  .schemes-inner { max-width: 1060px; margin: 0 auto; }
+  .schemes .kicker::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    margin-right: 12px;
+    vertical-align: middle;
+    background: currentColor;
+  }
+  .schemes h2 {
+    font-family: var(--font-display);
+    font-size: clamp(30px, 4.6vw, 48px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+    margin-bottom: 16px;
+  }
+  .schemes-text { font-size: 18px; color: var(--muted); max-width: 34em; margin: 0 auto; }
+  .schemes-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(18px, 3vw, 40px);
+    margin-top: 40px;
+  }
+  .schemes-grid figure { margin: 0; }
+  .schemes-pair { display: flex; justify-content: space-between; }
+  /* `picture` ist global `display: contents` — die Bilder selbst sind die Flex-Kinder. */
+  .schemes-pair img {
+    flex: 0 0 47%;
+    width: 47%;
+    min-width: 0;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .schemes-grid figcaption {
+    margin-top: 14px;
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+  .schemes-grid figcaption span {
+    display: block;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+  .schemes-more { margin-top: 28px; font-weight: 600; }
+  @media (max-width: 720px) {
+    .schemes { padding: 56px 0 52px; }
+    .schemes-inner > .kicker, .schemes h2, .schemes-text, .schemes-more { padding: 0 24px; }
+    .schemes-grid {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 18px;
+      padding: 0 24px 12px;
+    }
+    .schemes-grid li { flex: 0 0 72%; scroll-snap-align: center; }
+  }
+
   /* ---------- iPhone Duo (1.6) ---------- */
   /* Eigenes Band direkt unter dem Hero — das Highlight von 1.6. Es steht bewusst
      AUSSERHALB von <main>: `.feature:nth-of-type(even)` zaehlt die <section>-Geschwister
@@ -762,7 +836,7 @@
   "url": "https://booksafe.app/en/",
   "applicationCategory": "ReferenceApplication",
   "operatingSystem": "iOS 18.0, watchOS 11.0, Android",
-  "softwareVersion": "1.14",
+  "softwareVersion": "1.15",
   "inLanguage": [
     "de",
     "en"
@@ -862,11 +936,11 @@
     <a class="lang-switch" href="../" hreflang="de" lang="de">Deutsch</a>
   </div>
 
-  <p class="hero-update"><a href="whats-new-1-14/"><span class="dot" aria-hidden="true"></span>New in 1.14: color schemes and rereading<span class="pill-more"> — details</span></a></p>
+  <p class="hero-update"><a href="whats-new-1-15/"><span class="dot" aria-hidden="true"></span>New in 1.15: “Ordered” with a delivery date<span class="pill-more"> — details</span></a></p>
 
   <div class="hero-inner">
     <div class="hero-copy">
-      <p class="hero-kicker">BookSafe 1.14 · iPhone<span class="kicker-mid"> Duo · iPad · Apple Watch</span> · Android</p>
+      <p class="hero-kicker">BookSafe 1.15 · iPhone<span class="kicker-mid"> Duo · iPad · Apple Watch</span> · Android</p>
       <h1>Your library<br>belongs to <em>you.</em></h1>
       <p class="sub">Scan books by ISBN, keep every series straight down to the half-volume — no account and no subscription, on iPhone, iPad, Apple Watch and Android.</p>
       <div class="hero-cta">
@@ -898,6 +972,44 @@
     </div>
   </div>
 </header>
+
+<section class="schemes" id="color-schemes" aria-labelledby="schemes-title">
+  <div class="schemes-inner">
+    <p class="kicker">Since 1.14 · Color schemes</p>
+    <h2 id="schemes-title">Three color schemes, light and dark</h2>
+    <p class="schemes-text">Choose between Booky, Nordic and Kintsugi under “Color Scheme” in Settings — each with its own light and dark design. Booky is the default, with colors that are easy to read by day and by night. Free, on iPhone, iPad and Android.</p>
+    <ul class="schemes-grid" aria-label="Color schemes">
+      <li>
+        <figure>
+          <div class="schemes-pair">
+            <picture><source srcset="../assets/en-today-booky-dark.webp" type="image/webp"><img src="../assets/en-today-booky-dark.jpg" alt="Today tab in the Booky color scheme, dark" loading="lazy" decoding="async" width="720" height="1564"></picture>
+            <picture><source srcset="../assets/en-today-booky-light.webp" type="image/webp"><img src="../assets/en-today-booky-light.jpg" alt="Today tab in the Booky color scheme, light" loading="lazy" decoding="async" width="720" height="1564"></picture>
+          </div>
+          <figcaption>Booky<span>dark · light</span></figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure>
+          <div class="schemes-pair">
+            <picture><source srcset="../assets/en-today-nordic-dark.webp" type="image/webp"><img src="../assets/en-today-nordic-dark.jpg" alt="Today tab in the Nordic color scheme, dark" loading="lazy" decoding="async" width="720" height="1564"></picture>
+            <picture><source srcset="../assets/en-today-nordic-light.webp" type="image/webp"><img src="../assets/en-today-nordic-light.jpg" alt="Today tab in the Nordic color scheme, light" loading="lazy" decoding="async" width="720" height="1564"></picture>
+          </div>
+          <figcaption>Nordic<span>dark · light</span></figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure>
+          <div class="schemes-pair">
+            <picture><source srcset="../assets/en-today-kintsugi-dark.webp" type="image/webp"><img src="../assets/en-today-kintsugi-dark.jpg" alt="Today tab in the Kintsugi color scheme, dark" loading="lazy" decoding="async" width="720" height="1564"></picture>
+            <picture><source srcset="../assets/en-today-kintsugi-light.webp" type="image/webp"><img src="../assets/en-today-kintsugi-light.jpg" alt="Today tab in the Kintsugi color scheme, light" loading="lazy" decoding="async" width="720" height="1564"></picture>
+          </div>
+          <figcaption>Kintsugi<span>dark · light</span></figcaption>
+        </figure>
+      </li>
+    </ul>
+    <p class="schemes-more"><a href="whats-new-1-14/">More about the color schemes in version 1.14 →</a></p>
+  </div>
+</section>
 
 <section class="duo" id="iphone-duo" aria-labelledby="duo-title">
   <div class="duo-inner">
