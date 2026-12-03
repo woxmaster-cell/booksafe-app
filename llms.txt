@@ -4,7 +4,7 @@
 
 Die App scannt Bücher per ISBN, verfolgt den Lesefortschritt und hält Buchreihen im Blick. Die Sprache folgt dem Gerät: Deutsch oder Englisch.
 
-Aktuelle Version: 1.15. Im App Store und bei Google Play seit dem 1. Dezember 2026. Die Farbschemen Booky, Nordic und Kintsugi (jeweils hell und dunkel) sind auf iPhone, iPad und Android wählbar.
+Aktuelle Version: 1.16. Im App Store und bei Google Play seit dem 3. Dezember 2026. Die Farbschemen Booky, Nordic und Kintsugi (jeweils hell und dunkel) sind auf iPhone, iPad und Android wählbar.
 
 ## Preis
 
@@ -34,6 +34,8 @@ Aktuelle Version: 1.15. Im App Store und bei Google Play seit dem 1. Dezember 20
 - [Support and privacy, Android](https://booksafe.app/en/supportandroid/)
 - [Presse](https://booksafe.app/presse/): Eckdaten, Funktionen, Preis, Datenschutz
 - [Press](https://booksafe.app/en/press/): key facts, features, price, privacy
+- [Neu in 1.16](https://booksafe.app/neu-in-1-16/)
+- [What’s new in 1.16](https://booksafe.app/en/whats-new-1-16/)
 - [Neu in 1.15](https://booksafe.app/neu-in-1-15/)
 - [What’s new in 1.15](https://booksafe.app/en/whats-new-1-15/)
 - [Neu in 1.14](https://booksafe.app/neu-in-1-14/)
