@@ -27,7 +27,8 @@ einseitig bleibt und ob beide Schriften geladen sind — es endet mit
 Exit-Code 1, wenn eine Fassung durchfällt. Das Blatt schneidet sonst
 stillschweigend ab.
 
-**Reserve über dem Fuß: 34 px in beiden Fassungen (Stand 1.4–1.16; 1.2/1.3: 15 px, davor ~70/50 px).**
+**Reserve über dem Fuß: deutsch 15 px, englisch 10 px (Android-Fassung, Stand 1.16).**
+Davor, ohne Android, 34 px in beiden Fassungen (1.4–1.16; 1.2/1.3: 15 px, davor ~70/50 px).
 Das Blatt ist damit voll. Wer etwas ergänzt, muss an anderer Stelle kürzen — und
 sieht am Exit-Code, ob es gereicht hat. Drei Erfahrungswerte aus dem 1.2-Umbau:
 
@@ -63,3 +64,9 @@ Der One-Pager ist eine Verdichtung, keine Kopie:
 - Der Pressekontakt nennt nur „Sisofa“, keinen Klarnamen. In
   `support/index.html` steht der Name weiterhin — dort ist er als
   Verantwortlicher für die Datenverarbeitung rechtlich nötig.
+- Android und Google Play stehen auf dem Blatt, verdichtet aus der
+  Presse-Seite: Plattformzeile, beide Stores, Datenschutz getrennt für
+  Apple-Geräte und Android. Der Satz „Ein Kauf gilt nur für die Plattform,
+  auf der du ihn abgeschlossen hast“ steht auf der Presse-Seite; auf dem
+  Blatt hat er keinen Platz. Die englische Pro-Zeile nennt den Landespreis
+  („In Germany; prices vary by country“), wie die Presse-Seite.
