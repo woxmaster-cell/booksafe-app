@@ -266,8 +266,8 @@
       </table>
     </div>
     <div class="store">
-      <a href="https://apps.apple.com/de/app/booksafe/id6779730178"><img src="../assets/badge-de.svg" alt="Laden im App Store" width="144" height="48"></a>
-      <a href="https://play.google.com/store/apps/details?id=de.sisofa.booksafe"><img class="play-badge" src="../assets/google-play-badge-de.png" alt="Jetzt bei Google Play" width="646" height="250"></a>
+      <a href="https://apps.apple.com/de/app/booksafe/id6779730178?pt=129030960&amp;ct=ios-web-neu&amp;mt=8"><img src="../assets/badge-de.svg" alt="Laden im App Store" width="144" height="48"></a>
+      <a href="https://play.google.com/store/apps/details?id=de.sisofa.booksafe&amp;referrer=utm_source%3Dneu%26utm_medium%3Dweb%26utm_campaign%3Dwebsite"><img class="play-badge" src="../assets/google-play-badge-de.png" alt="Jetzt bei Google Play" width="646" height="250"></a>
       <a href="../">← Zurück zur Startseite</a>
     </div>
   </section>
@@ -286,6 +286,49 @@
   <p>BookSafe · Sisofa · <a href="mailto:kontakt@sisofa.de">kontakt@sisofa.de</a></p>
   <p>© 2026 Sisofa. Apple, das Apple-Logo und App Store sind Marken von Apple Inc. Google Play und das Google Play-Logo sind Marken von Google LLC.</p>
 </footer>
+
+<script>
+(function () {
+  var raw = location.search.charAt(0) === "?" ? location.search.slice(1) : location.search;
+  if (!raw) return;
+  var medium = null, source = null, mediums = 0, sources = 0;
+  var bits = raw.split("&"), i, part, eq, key, val;
+  for (i = 0; i < bits.length; i++) {
+    part = bits[i];
+    if (!part) continue;
+    eq = part.indexOf("=");
+    key = decodeURIComponent((eq < 0 ? part : part.slice(0, eq)).replace(/\+/g, " "));
+    val = decodeURIComponent((eq < 0 ? "" : part.slice(eq + 1)).replace(/\+/g, " "));
+    if (key === "utm_medium") { mediums++; medium = val; }
+    else if (key === "utm_source") { sources++; source = val; }
+  }
+  if (mediums !== 1 || sources !== 1 || medium !== "bio") return;
+  if (source !== "instagram" && source !== "tiktok") return;
+  var ct = "ios-bio-" + source;
+  var referrer = "utm_source%3D" + source + "%26utm_medium%3Dbio%26utm_campaign%3Dbio";
+  var links = document.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com"]');
+  for (i = 0; i < links.length; i++) rewrite(links[i]);
+  function rewrite(link) {
+    var href = link.getAttribute("href") || "";
+    if (href.indexOf("https://apps.apple.com/") === 0) link.setAttribute("href", replaceParam(href, "ct", ct));
+    else if (href.indexOf("https://play.google.com/") === 0) link.setAttribute("href", replaceParam(href, "referrer", referrer));
+  }
+  function replaceParam(href, name, value) {
+    var hash = "", hi = href.indexOf("#");
+    if (hi >= 0) { hash = href.slice(hi); href = href.slice(0, hi); }
+    var qi = href.indexOf("?"), base = qi < 0 ? href : href.slice(0, qi), segs = [], rawSegs, n, found = false;
+    if (qi >= 0) {
+      rawSegs = href.slice(qi + 1).split("&");
+      for (n = 0; n < rawSegs.length; n++) if (rawSegs[n]) segs.push(rawSegs[n]);
+    }
+    for (n = 0; n < segs.length; n++) {
+      if (segs[n].split("=")[0] === name) { segs[n] = name + "=" + value; found = true; }
+    }
+    if (!found) segs.push(name + "=" + value);
+    return base + "?" + segs.join("&") + hash;
+  }
+})();
+</script>
 
 <script data-goatcounter="https://booksafe.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

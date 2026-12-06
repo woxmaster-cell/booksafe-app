@@ -36,7 +36,7 @@ L = {
     "de": dict(
         detail=lambda v: f"neu-in-{v.replace('.', '-')}/",
         locale="de_DE", og="og-de.jpg", og_alt="BookSafe — Deine Bibliothek gehört dir.",
-        badge="badge-de.svg", badge_alt="Laden im App Store", store="https://apps.apple.com/de/app/booksafe/id6779730178",
+        badge="badge-de.svg", badge_alt="Laden im App Store", store="https://apps.apple.com/de/app/booksafe/id6779730178?pt=129030960&amp;ct=ios-web-sonst&amp;mt=8",
         home="Startseite", support="Support", contact="Kontakt", contact_href="support/#kontakt",
         other_name="English", other_lang="en",
         copyright="© 2026 Sisofa. Apple, das Apple-Logo und App Store sind Marken von Apple Inc.",
@@ -45,7 +45,7 @@ L = {
     "en": dict(
         detail=lambda v: f"whats-new-{v.replace('.', '-')}/",
         locale="en_US", og="og-en.jpg", og_alt="BookSafe — Your library belongs to you.",
-        badge="badge-en.svg", badge_alt="Download on the App Store", store="https://apps.apple.com/app/booksafe/id6779730178",
+        badge="badge-en.svg", badge_alt="Download on the App Store", store="https://apps.apple.com/app/booksafe/id6779730178?pt=129030960&amp;ct=ios-web-sonst-en&amp;mt=8",
         home="Home", support="Support", contact="Contact", contact_href="support/#contact",
         other_name="Deutsch", other_lang="de",
         copyright="© 2026 Sisofa. Apple, the Apple logo and App Store are trademarks of Apple Inc.",
@@ -91,6 +91,53 @@ COPY_PLAY = {
     "de": "© 2026 Sisofa. Apple, das Apple-Logo und App Store sind Marken von Apple Inc. Google Play und das Google Play-Logo sind Marken von Google LLC.",
     "en": "© 2026 Sisofa. Apple, the Apple logo and App Store are trademarks of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.",
 }
+
+
+# Bio-Links (?utm_medium=bio&utm_source=instagram|tiktok) reichen die Kennung an die
+# Store-Buttons weiter. Ohne diese Parameter bleiben die statischen hrefs.
+BIO_STORE = r"""<script>
+(function () {
+  var raw = location.search.charAt(0) === "?" ? location.search.slice(1) : location.search;
+  if (!raw) return;
+  var medium = null, source = null, mediums = 0, sources = 0;
+  var bits = raw.split("&"), i, part, eq, key, val;
+  for (i = 0; i < bits.length; i++) {
+    part = bits[i];
+    if (!part) continue;
+    eq = part.indexOf("=");
+    key = decodeURIComponent((eq < 0 ? part : part.slice(0, eq)).replace(/\+/g, " "));
+    val = decodeURIComponent((eq < 0 ? "" : part.slice(eq + 1)).replace(/\+/g, " "));
+    if (key === "utm_medium") { mediums++; medium = val; }
+    else if (key === "utm_source") { sources++; source = val; }
+  }
+  if (mediums !== 1 || sources !== 1 || medium !== "bio") return;
+  if (source !== "instagram" && source !== "tiktok") return;
+  var ct = "ios-bio-" + source;
+  var referrer = "utm_source%3D" + source + "%26utm_medium%3Dbio%26utm_campaign%3Dbio";
+  var links = document.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com"]');
+  for (i = 0; i < links.length; i++) rewrite(links[i]);
+  function rewrite(link) {
+    var href = link.getAttribute("href") || "";
+    if (href.indexOf("https://apps.apple.com/") === 0) link.setAttribute("href", replaceParam(href, "ct", ct));
+    else if (href.indexOf("https://play.google.com/") === 0) link.setAttribute("href", replaceParam(href, "referrer", referrer));
+  }
+  function replaceParam(href, name, value) {
+    var hash = "", hi = href.indexOf("#");
+    if (hi >= 0) { hash = href.slice(hi); href = href.slice(0, hi); }
+    var qi = href.indexOf("?"), base = qi < 0 ? href : href.slice(0, qi), segs = [], rawSegs, n, found = false;
+    if (qi >= 0) {
+      rawSegs = href.slice(qi + 1).split("&");
+      for (n = 0; n < rawSegs.length; n++) if (rawSegs[n]) segs.push(rawSegs[n]);
+    }
+    for (n = 0; n < segs.length; n++) {
+      if (segs[n].split("=")[0] === name) { segs[n] = name + "=" + value; found = true; }
+    }
+    if (!found) segs.push(name + "=" + value);
+    return base + "?" + segs.join("&") + hash;
+  }
+})();
+</script>
+"""
 
 
 def page(lang, *, path, depth, title, description, og_title, og_desc, alternates,
@@ -176,6 +223,7 @@ def page(lang, *, path, depth, title, description, og_title, og_desc, alternates
   <p>{copyright or c['copyright']}</p>
 </footer>
 
+{BIO_STORE}
 <script data-goatcounter="https://booksafe.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
@@ -747,13 +795,19 @@ CSS_112 = """
   .film-figure.two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 480px; }
 """
 
-PLAY_URL = "https://play.google.com/store/apps/details?id=de.sisofa.booksafe"
+def play_href(bereich):
+    return (
+        "https://play.google.com/store/apps/details?id=de.sisofa.booksafe"
+        "&amp;referrer=utm_source%3D" + bereich
+        + "%26utm_medium%3Dweb%26utm_campaign%3Dwebsite"
+    )
 PLAY_CSS = {"de": "\n  .store img.play-badge { height: 63px; }\n",
             "en": "\n  .store img.play-badge { height: 71px; }\n"}
 
 
 def with_android(lang, card):
     """Nur die 1.12-Karte „Gut zu wissen“: Android ehrlich dazunehmen, ohne einen Preis zu erfinden."""
+    play = play_href("neu" if lang == "de" else "neu-en")
     if lang == "de":
         card = card.replace(
             "iPhone und iPad ab iOS 18, Apple Watch ab watchOS 11",
@@ -770,7 +824,7 @@ def with_android(lang, card):
         card = card.replace(
             '<img src="../assets/badge-de.svg" alt="Laden im App Store" width="144" height="48"></a>',
             '<img src="../assets/badge-de.svg" alt="Laden im App Store" width="144" height="48"></a>\n'
-            f'      <a href="{PLAY_URL}"><img class="play-badge" src="../assets/google-play-badge-de.png" alt="Jetzt bei Google Play" width="646" height="250"></a>')
+            f'      <a href="{play}"><img class="play-badge" src="../assets/google-play-badge-de.png" alt="Jetzt bei Google Play" width="646" height="250"></a>')
     else:
         card = card.replace(
             "iPhone and iPad on iOS 18 or later, Apple Watch on watchOS 11 or later",
@@ -787,7 +841,7 @@ def with_android(lang, card):
         card = card.replace(
             '<img src="../../assets/badge-en.svg" alt="Download on the App Store" width="144" height="48"></a>',
             '<img src="../../assets/badge-en.svg" alt="Download on the App Store" width="144" height="48"></a>\n'
-            f'      <a href="{PLAY_URL}"><img class="play-badge" src="../../assets/google-play-badge-en.png" alt="Get it on Google Play" width="646" height="250"></a>')
+            f'      <a href="{play}"><img class="play-badge" src="../../assets/google-play-badge-en.png" alt="Get it on Google Play" width="646" height="250"></a>')
     return card
 
 
@@ -1498,7 +1552,7 @@ def build_archive(lang):
     store = (f"""  <section class="card">
     <div class="store">
       <a href="{L[lang]['store']}"><img src="{up}assets/{L[lang]['badge']}" alt="{L[lang]['badge_alt']}" width="144" height="48"></a>
-      <a href="{PLAY_URL}"><img class="play-badge" src="{up}assets/{play_img}" alt="{play_alt}" width="646" height="250"></a>
+      <a href="{play_href('sonst' if de else 'sonst-en')}"><img class="play-badge" src="{up}assets/{play_img}" alt="{play_alt}" width="646" height="250"></a>
       <a href="../">{L[lang]['back2']}</a>
     </div>
   </section>""")
