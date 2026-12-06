@@ -19,8 +19,8 @@ from articles import ARTICLES, PUBLISHED  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 BASE = "https://booksafe.app/ratgeber/"
-STORE = "https://apps.apple.com/de/app/booksafe/id6779730178"
-PLAY = "https://play.google.com/store/apps/details?id=de.sisofa.booksafe"
+STORE = "https://apps.apple.com/de/app/booksafe/id6779730178?pt=129030960&amp;ct=ios-web-ratgeber&amp;mt=8"
+PLAY = "https://play.google.com/store/apps/details?id=de.sisofa.booksafe&amp;referrer=utm_source%3Dratgeber%26utm_medium%3Dweb%26utm_campaign%3Dwebsite"
 
 CSS = """
   :root {
