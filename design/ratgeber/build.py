@@ -273,6 +273,7 @@ def build():
     for a in ARTICLES:
         rel = "../../"
         url = f"{BASE}{a['slug']}/"
+        datum = a.get("published", PUBLISHED)
         body = a["body"].replace("{SHOT:", "\x00").split("\x00")
         # Platzhalter {SHOT:name|alt|caption} → Bild
         out = [body[0]]
@@ -283,7 +284,7 @@ def build():
         more = "\n".join(f'    <a href="../{o["slug"]}/">{html.escape(o["h1"])}</a>' for o in others)
         content = f"""  <section class="card">
 {''.join(out)}
-    <p class="meta">Sisofa · {PUBLISHED.strftime('%d.%m.%Y')}</p>
+    <p class="meta">Sisofa · {datum.strftime('%d.%m.%Y')}</p>
   </section>
 
 {cta(rel)}
@@ -298,8 +299,8 @@ def build():
             "headline": a["h1"],
             "description": a["description"],
             "inLanguage": "de",
-            "datePublished": PUBLISHED.isoformat(),
-            "dateModified": PUBLISHED.isoformat(),
+            "datePublished": datum.isoformat(),
+            "dateModified": datum.isoformat(),
             "author": publisher,
             "publisher": publisher,
             "mainEntityOfPage": url,
@@ -332,7 +333,7 @@ def build():
     }
     jsonld = [jsonld, breadcrumbs(("Ratgeber", BASE))]
     doc = page(url=BASE, rel="../", title="BookSafe Ratgeber: rund ums Lesen und Sammeln",
-               description="Kurze Ratgeber zur eigenen Bibliothek: Neuerscheinungen, Buchreihen, der Stapel ungelesener Bücher, Leihfristen und Bücher erfassen.",
+               description="Kurze Ratgeber zur eigenen Bibliothek: Neuerscheinungen, Buchreihen, der Stapel ungelesener Bücher, Leihfristen, Bücher erfassen und das Lesejahr.",
                h1="Ratgeber rund ums Lesen und Sammeln", sub="Kurze Antworten auf Fragen, die sich jede Leserin und jeder Leser irgendwann stellt.",
                kicker="BookSafe", body=content, jsonld=jsonld)
     target = ROOT / "ratgeber" / "index.html"
