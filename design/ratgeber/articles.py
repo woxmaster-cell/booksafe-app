@@ -13,6 +13,10 @@ Belege für die App-Aussagen (Stand 19.10.2026, App 1.8):
 - ISBN-Scanner liest Barcode und gedruckte Nummer: FEAT-235
 - Import aus anderen Apps: OPT-323; Export CSV/PDF; Backup-Datei: FEAT-237
 - Preis: kostenlos bis 50 Bücher, Pro 3,99 € einmalig (Store, Presse-One-Pager)
+
+Lesejahr (11.12.2026): nur index.html (Hero-Zeile, Abschnitt „Dein Lesejahr als Film“,
+#filmdesigns) und die Seiten neu-in-1-*. Kein Satz zum Funktionsumfang des
+Jahresrückblicks auf Android oder bei Google Play.
 """
 import datetime
 
@@ -157,6 +161,64 @@ ARTICLES = [
 
     <h3>Die eigenen Daten sichern</h3>
     <p>BookSafe braucht kein Konto. Auf iPhone und iPad gleicht sich die Bibliothek über deine private iCloud ab. Auf Android bleibt sie auf dem Gerät; ein Backup vom iPhone übernimmst du als Datei im Tab „Optionen“. Export als CSV oder PDF geht auf beiden.</p>
+""",
+    },
+    {
+        "slug": "lesejahr-rueckblick",
+        "title": "Lesejahr zurückblicken: Kennzahlen, Top 3 und Film | BookSafe",
+        "description": "So blickst du auf dein Lesejahr zurück: Kennzahlen, Top 3 mit Medaillen und dein Jahr als Film zum Teilen, in fünf Designs.",
+        "h1": "Dein Lesejahr zurückblicken",
+        "sub": "Kennzahlen, die Top 3 mit Medaillen und dein Jahr als Film.",
+        "teaser": "Was der Jahresrückblick zählt, wie du drei Bücher krönst und den Film in fünf Designs teilst.",
+        "published": datetime.date(2026, 12, 11),
+        "body": """
+    <p class="lead">Ein Lesejahr ist schnell vorbei. Im Januar bleibt oft nur das letzte Buch hängen. Ein Rückblick holt den Rest zurück: die Kennzahlen des Jahres, drei Bücher, die bleiben sollen, und ein Film, den du teilen kannst, ohne eine Liste abzutippen.</p>
+
+    <h3>Worauf ein Rückblick schaut</h3>
+    <p>Sieh auf das, was du zu Ende gelesen hast. Der Stapel im Regal und die Bücher, die du wirklich gelesen hast, sind zwei verschiedene Jahre. Drei Titel, die du noch im Kopf hast, zeichnen das Jahr klarer als eine Rangliste von allem.</p>
+    <p>Neben der Summe lohnt der Verlauf. In welchen Monaten du gelesen hast, welches Genre sich durchgezogen hat und welches Buch das längste war, sagt mehr als eine einzelne Zahl. Für dich selbst gehören auch die abgebrochenen Bücher in dieses Bild: was nicht gezündet hat, gehört zur Bilanz, die du dir machst.</p>
+    <p>Drei Fragen reichen für die eigene Auswahl. Welches Buch denkst du noch, ohne es aufzuschlagen? Welches hat dich überrascht? Welches würdest du jemandem in die Hand geben? Ein Punktesystem brauchst du dafür nicht.</p>
+
+    <h3>Während des Jahres festhalten</h3>
+    <p>Trag ein Buch ein, wenn du es ausliest, noch im laufenden Jahr. Was im März zu Ende war und nie festgehalten wurde, fehlt später in jeder Bilanz. Seiten, das Datum und ein kurzer Eindruck reichen als Notiz. Wie die Bücher in die Bibliothek kommen, steht im Ratgeber <a href="../buecher-erfassen/">Eigene Bücher erfassen</a>.</p>
+    <p>Was lange ungelesen gewartet hat, gehört zum Jahr dazu. Wie du den Stapel kleiner machst, steht unter <a href="../sub-abbauen/">SuB abbauen</a>. Eine Reihe, die du im neuen Jahr weiterlesen willst, sortierst du am besten jetzt: Band und Reihenfolge stehen im Ratgeber <a href="../buchreihe-reihenfolge/">Buchreihen in der richtigen Reihenfolge lesen</a>. Was erst erscheinen soll, merkst du dir an einem Ort, dazu <a href="../neuerscheinungen-nicht-verpassen/">Neuerscheinungen nicht verpassen</a>.</p>
+
+    <h3>Die Kennzahlen im Jahresrückblick</h3>
+    <p>Am Jahresende macht BookSafe aus deinen gelesenen Büchern einen Rückblick: Bücher, Seiten, Top-Genre, produktivster Monat und längstes Buch. Die Startseite nennt denselben Rückblick für 2026 so: „Dein Jahresrückblick 2026: deine Kennzahlen, die Top 3 mit Medaillen – und dein Lesejahr als Film zum Teilen, in fünf Designs.“</p>
+    <p>Große Zahlen stehen mit Tausenderpunkt. Die Seite zu Version 1.9 nennt dafür das Beispiel „23.382“ Seiten. Das Beispiel zeigt die Schreibweise.</p>
+    <p>Ein weiteres Mal gelesen zählt als eigener Durchgang. Über „Weitere Aktionen“ startest du ein gelesenes Buch noch einmal. Es steht dann auf „Am Wiederlesen“, bei Hörbüchern auf „Am Wiederhören“. Jeder Durchgang zählt für Jahresziel, Jahresrückblick und Stempel. Im Buchdetail siehst du alle Lesedurchgänge mit Datum und deinem Eindruck.</p>
+    {SHOT:de-yearinreview|Jahresrückblick mit Kennzahlen und Top-3-Podest|Jahresrückblick mit Kennzahlen und Top-3-Podest}
+
+    <h3>Die Top 3 auf dem Podest</h3>
+    <p>Du krönst drei Lieblingsbücher aufs Top-3-Podest: Gold, Silber und Bronze. Die bestbewerteten Bücher schlägt BookSafe dir vor. Der Vorschlag ist ein Anfang. Die drei, die du weitergeben würdest, können andere sein als die mit den meisten Sternen.</p>
+    <p>Am Podest liest VoiceOver „Buch des Jahres – Platz 1“ samt Titel und Autor vor. So ist der erste Platz auch in der Sprachausgabe benannt.</p>
+
+    <h3>Fünf Filme, ein Lesejahr</h3>
+    <p>Auf Wunsch wird aus dem Rückblick ein animierter Film zum Anschauen und Teilen, in fünf Designs. Im Jahresrückblick wählst du über den Paletten-Knopf, wie der Film aussieht. Jedes Design hat seine eigene Musik. Teilen kannst du ihn als Video oder als Bilder. Länge und Look der fünf Filme stehen auf der Startseite bei den <a href="/#filmdesigns">Filmdesigns</a>.</p>
+    <ul>
+      <li><strong>Modern.</strong> Goldene Zahlen auf leuchtendem Verlauf, der Klassiker. 40 Sekunden.</li>
+      <li><strong>Jahrbuch.</strong> Dein Jahr als gebundenes Buch in drei Bänden: Regal, Papierstapel, Katalogkarte. Der Leineneinband klappt auf, die Seiten blättern um. Eine Minute.</li>
+      <li><strong>Zeitung 1900.</strong> Eine historische Zeitung mit Druckwalze, Stempel und Sepia-Stichen. Das Buch des Jahres steht als freigestelltes Buch auf dem Podest. Eine Minute.</li>
+      <li><strong>Lesepass.</strong> Dein Lesejahr als Comic-Lesepass: zehn Seiten zum Umblättern, mit Stempeln, Ticket und eigenem Song. 80 Sekunden.</li>
+      <li><strong>Verträumt.</strong> Eine Mondnacht. Die Bücher ruhen auf Wolken, Zahlen werden zu Sternen, aus der Mondsichel wird ein Vollmond. Gut eine Minute.</li>
+    </ul>
+    <p>Bei „Verträumt“ leuchten bis zu 100 Bücher als eigener Stern im Sternbild, auf dem iPad hochkant bis zu 200. Am iPad nutzt der Film die ganze Breite.</p>
+    <p>Der Film zeigt auch das Buch, das am längsten ungelesen bei dir liegt. Im Buchdetail siehst du dazu, seit wie vielen Tagen ein Buch auf dem SuB liegt. Gezählt wird der Tag, an dem du es in BookSafe aufgenommen hast.</p>
+    <p>Auf der Startseite liegt der Bildsatz von „Verträumt“: zehn Seiten und das Abschlussbild. Die Bilder zeigen die Titelseite „Dein Lesejahr 2026“, das erste Buch auf einer Wolke, die gelesenen Bücher als Sterne, die Seitenzahl, den Lesekalender Monat für Monat, die Bewertung in Sternen, das Genre des Jahres, den dicksten Brocken, die SuB-Leiche, die Bücher des Jahres und das Abschlussbild „Träum weiter“.</p>
+
+    <h3>Teilen: Übersicht, Video oder einzelne Bilder</h3>
+    <p>Der Teilen-Knopf im Jahresrückblick fragt, was du schicken möchtest. „Bild teilen“ ist die Übersicht deines Jahres. „Video teilen“ ist der Film im gewählten Design. Das Video lässt sich teilen, ohne dass du den Film vorher ansiehst.</p>
+    <p>Neben dem Video gehen einzelne Bilder, bis zu zehn Seiten auf einmal. Ein Design genügt. Such dir das aus, das du selbst noch einmal ansehen magst. Jahr und Bücher stehen auf den Seiten schon drauf, eine lange Bildunterschrift brauchst du dazu nicht.</p>
+    <p>Ein einzelnes gelesenes oder gehörtes Buch teilst du getrennt davon. Aus dem Buchdetail geht es als Story hinaus: mit seiner Nummer im Lesejahr, deinen Sternen, deinem Eindruck und auf Wunsch deinen Gedanken zum Buch. Diese Kurzbewertung gibt es in allen acht Designs des Leseupdates. Sie zeigt ein Buch. Der Film zeigt das Jahr.</p>
+
+    <h3>Kurz zusammengefasst</h3>
+    <ul>
+      <li>Festgehalten wird, was du gelesen hast. Eintragen, solange das Jahr läuft.</li>
+      <li>Der Jahresrückblick nennt Bücher, Seiten, Top-Genre, den produktivsten Monat und das längste Buch.</li>
+      <li>Drei Lieblingsbücher kommen aufs Podest: Gold, Silber und Bronze. Die Bestbewerteten sind der Vorschlag.</li>
+      <li>Der Film hat fünf Designs, jedes mit eigener Musik. Teilen geht als Übersicht, als Video oder als einzelne Bilder, bis zu zehn Seiten auf einmal.</li>
+      <li>Die Designs siehst du auf der Startseite unter <a href="/#filmdesigns">Filmdesigns</a>.</li>
+    </ul>
 """,
     },
 ]
