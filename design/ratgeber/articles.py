@@ -184,8 +184,8 @@ ARTICLES = [
     <p>Was lange ungelesen gewartet hat, gehört zum Jahr dazu. Wie du den Stapel kleiner machst, steht unter <a href="../sub-abbauen/">SuB abbauen</a>. Eine Reihe, die du im neuen Jahr weiterlesen willst, sortierst du am besten jetzt: Band und Reihenfolge stehen im Ratgeber <a href="../buchreihe-reihenfolge/">Buchreihen in der richtigen Reihenfolge lesen</a>. Was erst erscheinen soll, merkst du dir an einem Ort, dazu <a href="../neuerscheinungen-nicht-verpassen/">Neuerscheinungen nicht verpassen</a>.</p>
 
     <h3>Die Kennzahlen im Jahresrückblick</h3>
-    <p>Am Jahresende macht BookSafe aus deinen gelesenen Büchern einen Rückblick: Bücher, Seiten, Top-Genre, produktivster Monat und längstes Buch. Die Startseite nennt denselben Rückblick für 2026 so: „Dein Jahresrückblick 2026: deine Kennzahlen, die Top 3 mit Medaillen – und dein Lesejahr als Film zum Teilen, in fünf Designs.“</p>
-    <p>Große Zahlen stehen mit Tausenderpunkt. Die Seite zu Version 1.9 nennt dafür das Beispiel „23.382“ Seiten. Das Beispiel zeigt die Schreibweise.</p>
+    <p>Am Jahresende macht BookSafe aus deinen gelesenen Büchern einen Rückblick: Bücher, Seiten, Top-Genre, produktivster Monat und längstes Buch. Für 2026 heißt das: deine Kennzahlen, die Top 3 mit Medaillen – und dein Lesejahr als Film zum Teilen, in fünf Designs.</p>
+    <p>Große Zahlen stehen mit Tausenderpunkt, etwa 23.382 Seiten.</p>
     <p>Ein weiteres Mal gelesen zählt als eigener Durchgang. Über „Weitere Aktionen“ startest du ein gelesenes Buch noch einmal. Es steht dann auf „Am Wiederlesen“, bei Hörbüchern auf „Am Wiederhören“. Jeder Durchgang zählt für Jahresziel, Jahresrückblick und Stempel. Im Buchdetail siehst du alle Lesedurchgänge mit Datum und deinem Eindruck.</p>
     {SHOT:de-yearinreview|Jahresrückblick mit Kennzahlen und Top-3-Podest|Jahresrückblick mit Kennzahlen und Top-3-Podest}
 
