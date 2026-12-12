@@ -60,7 +60,18 @@
   </url>
   <url>
     <loc>https://booksafe.app/ratgeber/lesejahr-rueckblick/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/ratgeber/lesejahr-rueckblick/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/guide/reading-year-review/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/ratgeber/lesejahr-rueckblick/"/>
     <lastmod>2026-12-11</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://booksafe.app/en/guide/reading-year-review/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/ratgeber/lesejahr-rueckblick/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/guide/reading-year-review/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/ratgeber/lesejahr-rueckblick/"/>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
