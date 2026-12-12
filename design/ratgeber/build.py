@@ -167,7 +167,7 @@ BIO_STORE = r"""<script>
 """
 
 
-def page(*, url, rel, title, description, h1, sub, kicker, body, jsonld):
+def page(*, url, rel, title, description, h1, sub, kicker, body, jsonld, alternates=""):
     """Ein vollständiges Dokument. `rel` ist der Pfad zurück zur Wurzel."""
     e = html.escape
     return f"""<!DOCTYPE html>
@@ -197,7 +197,7 @@ def page(*, url, rel, title, description, h1, sub, kicker, body, jsonld):
 <link rel="apple-touch-icon" href="{rel}assets/apple-touch-icon.png">
 <meta name="apple-itunes-app" content="app-id=6779730178">
 <link rel="canonical" href="{url}">
-<link rel="stylesheet" href="{rel}assets/tokens.css">
+{alternates}<link rel="stylesheet" href="{rel}assets/tokens.css">
 <link rel="stylesheet" href="{rel}assets/fonts.css">
 <script type="application/ld+json">
 {json.dumps(jsonld, ensure_ascii=False, indent=2)}
@@ -307,8 +307,18 @@ def build():
             "image": "https://booksafe.app/assets/og-de.jpg",
         }
         jsonld = [jsonld, breadcrumbs(("Ratgeber", BASE), (a["h1"], url))]
+        # Englisch ist eine statische Seite, kein zweiter Lauf dieses Generators.
+        # Hier nur das hreflang-Paar, damit ein Neuaufbau es nicht wieder löscht.
+        alternates = ""
+        if a["slug"] == "lesejahr-rueckblick":
+            en_url = "https://booksafe.app/en/guide/reading-year-review/"
+            alternates = (
+                f'<link rel="alternate" hreflang="en" href="{en_url}">\n'
+                f'<link rel="alternate" hreflang="de" href="{url}">\n'
+                f'<link rel="alternate" hreflang="x-default" href="{url}">\n'
+            )
         doc = page(url=url, rel=rel, title=a["title"], description=a["description"], h1=a["h1"],
-                   sub=a["sub"], kicker="Ratgeber", body=content, jsonld=jsonld)
+                   sub=a["sub"], kicker="Ratgeber", body=content, jsonld=jsonld, alternates=alternates)
         target = ROOT / "ratgeber" / a["slug"] / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(doc, encoding="utf-8")

@@ -17,6 +17,10 @@ Belege für die App-Aussagen (Stand 19.10.2026, App 1.8):
 Lesejahr (11.12.2026): nur index.html (Hero-Zeile, Abschnitt „Dein Lesejahr als Film“,
 #filmdesigns) und die Seiten neu-in-1-*. Kein Satz zum Funktionsumfang des
 Jahresrückblicks auf Android oder bei Google Play.
+
+Die englische Fassung (12.12.2026) ist die statische Seite
+en/guide/reading-year-review/index.html. Dieser Generator schreibt sie nicht.
+Er setzt im deutschen Artikel nur die hreflang-Zeilen.
 """
 import datetime
 
