@@ -1,4 +1,4 @@
-"""Erzeugt neu-in-1-16/, en/whats-new-1-16/, neu-in-1-15/, en/whats-new-1-15/, neu-in-1-14/, en/whats-new-1-14/, neu-in-1-13/, en/whats-new-1-13/, neu-in-1-12/, en/whats-new-1-12/, neu-in-1-11/, en/whats-new-1-11/, neu-in-1-10/, en/whats-new-1-10/, neu-in-1-9/, en/whats-new-1-9/, neu-in-1-8/, en/whats-new-1-8/, versionen/ und en/versions/ der Landingpage.
+"""Erzeugt neu-in-1-17/, en/whats-new-1-17/, neu-in-1-16/, en/whats-new-1-16/, neu-in-1-15/, en/whats-new-1-15/, neu-in-1-14/, en/whats-new-1-14/, neu-in-1-13/, en/whats-new-1-13/, neu-in-1-12/, en/whats-new-1-12/, neu-in-1-11/, en/whats-new-1-11/, neu-in-1-10/, en/whats-new-1-10/, neu-in-1-9/, en/whats-new-1-9/, neu-in-1-8/, en/whats-new-1-8/, versionen/ und en/versions/ der Landingpage.
 
 Aufruf: python3 -I build_pages.py <landingpage-repo> <asc_notes.json>
 Quelle der Detailseiten 1.2–1.11: deren eigenes <main> (Karten „Neu“/„Verbessert“/„Behoben“).
@@ -19,11 +19,11 @@ EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "Au
              "September", "October", "November", "December"]
 # Store-live-Daten (Produktstatus.md §3)
 RELEASES = {
-    "1.16": (3, 12), "1.15": (1, 12), "1.14": (27, 11), "1.13": (22, 11), "1.12": (15, 11), "1.11": (7, 11), "1.10": (3, 11), "1.9": (28, 10), "1.8": (17, 10), "1.7": (12, 10), "1.6": (7, 10), "1.5": (27, 9), "1.4": (25, 9), "1.3": (23, 9),
+    "1.17": (13, 12), "1.16": (3, 12), "1.15": (1, 12), "1.14": (27, 11), "1.13": (22, 11), "1.12": (15, 11), "1.11": (7, 11), "1.10": (3, 11), "1.9": (28, 10), "1.8": (17, 10), "1.7": (12, 10), "1.6": (7, 10), "1.5": (27, 9), "1.4": (25, 9), "1.3": (23, 9),
     "1.2": (14, 9), "1.1": (15, 8), "1.0": (6, 8), "0.9": (28, 7), "0.8": (24, 7),
     "0.7": (16, 7), "0.6": (12, 7), "0.5": (7, 7), "0.4": (1, 7),
 }
-DETAIL_PAGES = ["1.15", "1.14", "1.13", "1.12", "1.11", "1.10", "1.9", "1.8", "1.7", "1.6", "1.5", "1.4", "1.3", "1.2"]
+DETAIL_PAGES = ["1.16", "1.15", "1.14", "1.13", "1.12", "1.11", "1.10", "1.9", "1.8", "1.7", "1.6", "1.5", "1.4", "1.3", "1.2"]
 NOTE_ONLY = ["1.1", "1.0", "0.9", "0.8", "0.7", "0.6", "0.5", "0.4"]
 
 
@@ -1429,6 +1429,106 @@ def build_116(lang):
                 copyright=COPY_PLAY["en"])
 
 
+# ---------------------------------------------------------------- Neu in 1.17
+def build_117(lang):
+    """Texte aus AppStoreConnect.md §2/§3 (Versionshinweise 1.17, freigegeben 13.12.2026) und PlayStore.md
+    `changelog 27` (Android 1.17, freigegeben 13.12.2026). iOS und Android 1.17 seit 13.12.2026 live.
+    Android: Laufzeit im Blatt „Buchdaten bearbeiten“ (AND-FEAT-064), keine Uhr."""
+    if lang == "de":
+        body = f"""
+  <section class="card lead">
+    <h2>Worum es in diesem Update geht</h2>
+    <p>BookSafe 1.17 rechnet Hörbücher in Zeit statt in Seiten: mit Laufzeit, Hörfortschritt und gehörten Stunden. Dazu teilst du dein Buch des Jahres als eigene Karte, und es gibt das neue Teilen-Design „Goldenes Buch“.</p>
+    <p>Dieselbe Version 1.17 liegt auch bei Google Play, seit dem 13. Dezember 2026. Widgets und die Uhr gibt es auf Android nicht.</p>
+    <p>Diese Seite beschreibt die Änderungen ausführlicher, als es in die Versionshinweise im App Store passt.</p>
+    <p class="updated">Version 1.17 · im App Store und bei Google Play seit 13. Dezember 2026</p>
+  </section>
+
+  <section class="card">
+    <h2>Neu</h2>
+
+    <h3><span class="num">1</span>Hörbücher in Zeit statt in Seiten</h3>
+    <p>Trag bei einem Hörbuch die <strong>Laufzeit</strong> ein und halte deinen Hörstand in Stunden und Minuten oder in Prozent fest. Mit <strong>„Hörsitzung starten“</strong> zählt BookSafe gehörte Minuten statt Seiten, auch auf der Apple Watch. Deine <strong>gehörten Stunden</strong> siehst du in den Statistiken und im Jahresrückblick. Auf Android trägst du die Laufzeit unter „Buchdaten bearbeiten“ ein.</p>
+    <p class="note">Gut zu wissen: Bei den Seiten zählen jetzt nur noch gelesene Bücher, gehörte zählen in Stunden. Wenn du viel hörst, sinkt deine Seitenzahl, und ein Seiten-Stempel kann wieder verschwinden.</p>
+
+    <h3><span class="num">2</span>Buch des Jahres teilen</h3>
+    <p>Im Jahresrückblick bekommt jeder Platz unter <strong>„Deine Top 3“</strong> eine eigene Karte zum Teilen — mit Cover, Bewertung und deinen Kennzahlen, in allen Teilen-Designs. Tippe dafür auf den Teilen-Knopf neben dem Buch.</p>
+
+    <h3><span class="num">3</span>Teilen-Design „Goldenes Buch“</h3>
+    <p>Leseupdate, Kurzbewertung und Buch des Jahres gibt es jetzt auch auf Pergament im Goldrahmen, mit roten Wachssiegeln. Du findest das Design beim Teilen unter den übrigen Designs.</p>
+
+    <h3><span class="num">4</span>Import aus Calibre</h3>
+    <p>BookSafe erkennt jetzt CSV-Kataloge aus der E-Book-Verwaltung Calibre, auch mit Büchern ohne ISBN. Titel und Autor bleiben so, wie du sie dort gepflegt hast. Den Import findest du in den Einstellungen unter <strong>„Daten-Import“</strong>.</p>
+    <p class="note">Dazu viele weitere Detailverbesserungen.</p>
+  </section>
+
+  <section class="card">
+    <h2>Ältere Versionen</h2>
+    <p>Was BookSafe seit Version 0.4 dazugelernt hat — vom Ausleih-Tracker über iCloud-Sync und die Apple Watch bis zu den Farbschemen —, steht gesammelt im Archiv. Die vorige Version, 1.16, steht dort ebenfalls. Zusammen zeigen die Versionen, was die App heute alles kann.</p>
+    <a class="archive-link" href="../versionen/">Zum Archiv der älteren Versionen →</a>
+  </section>
+
+{with_android(lang, good_to_know(lang, 1))}
+"""
+        return page(lang, path="neu-in-1-17/", depth=1,
+                    title="BookSafe — Neu in Version 1.17",
+                    description="Was BookSafe 1.17 neu bringt: Hörbücher mit Laufzeit und gehörten Stunden, dein Buch des Jahres als Karte, das Design „Goldenes Buch“ und Calibre-Import.",
+                    og_title="BookSafe — Neu in Version 1.17",
+                    og_desc="Hörbücher in Zeit statt in Seiten, dein Buch des Jahres als Karte zum Teilen und das Design „Goldenes Buch“.",
+                    alternates={"de": "neu-in-1-17/", "en": "en/whats-new-1-17/"},
+                    h1="Neu in Version 1.17",
+                    sub="Im App Store und bei Google Play seit 13. Dezember 2026",
+                    header_links='  <a class="home" href="../">← Zur Startseite</a>',
+                    body=body, extra_css=PLAY_CSS["de"],
+                    copyright=COPY_PLAY["de"])
+    body = f"""
+  <section class="card lead">
+    <h2>What this update is about</h2>
+    <p>BookSafe 1.17 measures audiobooks in time instead of pages: with length, listening progress and hours listened. You can also share your Book of the Year as its own card, and there’s a new “Golden Book” sharing design.</p>
+    <p>The same version 1.17 has been on Google Play since 13 December 2026. Android has no widgets and no watch.</p>
+    <p>This page describes the changes in more detail than fits into the App Store release notes.</p>
+    <p class="updated">Version 1.17 · on the App Store and Google Play since 13 December 2026</p>
+  </section>
+
+  <section class="card">
+    <h2>New</h2>
+
+    <h3><span class="num">1</span>Audiobooks in time instead of pages</h3>
+    <p>Enter the <strong>length</strong> of an audiobook and track your position in hours and minutes or in percent. With <strong>“Start Listening Session”</strong>, BookSafe counts minutes listened instead of pages, on Apple Watch too. You’ll find your <strong>hours listened</strong> in Statistics and in the Year in Review. On Android, you enter the length when you edit the book’s data.</p>
+    <p class="note">Good to know: Pages now only count books you’ve read; books you’ve listened to count in hours. If you listen a lot, your page count goes down, and a page stamp may disappear again.</p>
+
+    <h3><span class="num">2</span>Share your Book of the Year</h3>
+    <p>In the Year in Review, each book under <strong>“Your Top 3”</strong> gets its own card to share — with cover, rating and your key figures, in all sharing designs. Just tap the share button next to the book.</p>
+
+    <h3><span class="num">3</span>“Golden Book” sharing design</h3>
+    <p>Reading update, quick review and Book of the Year now also come on parchment in a golden frame, with red wax seals. You’ll find the design among the others when you share.</p>
+
+    <h3><span class="num">4</span>Import from Calibre</h3>
+    <p>BookSafe now recognizes CSV catalogs from the e-book library software Calibre, including books without an ISBN. Title and author stay the way you keep them there. You’ll find the import in Settings under <strong>“Data Import”</strong>.</p>
+    <p class="note">Plus many further refinements.</p>
+  </section>
+
+  <section class="card">
+    <h2>Earlier versions</h2>
+    <p>What BookSafe has learned since version 0.4 — from the loan tracker and iCloud sync to the Apple Watch and the color schemes — is collected in the archive. The previous version, 1.16, is there too. Together, the versions show everything the app can do today.</p>
+    <a class="archive-link" href="../versions/">To the archive of earlier versions →</a>
+  </section>
+
+{with_android(lang, good_to_know(lang, 2))}
+"""
+    return page(lang, path="en/whats-new-1-17/", depth=2,
+                title="BookSafe — What’s new in version 1.17",
+                description="What BookSafe 1.17 adds: audiobooks with length and hours listened, your Book of the Year as a card, the “Golden Book” design and Calibre import.",
+                og_title="BookSafe — What’s new in version 1.17",
+                og_desc="Audiobooks in time instead of pages, your Book of the Year as a card to share and the “Golden Book” design.",
+                alternates={"de": "neu-in-1-17/", "en": "en/whats-new-1-17/"},
+                h1="What’s new in version 1.17",
+                sub="On the App Store and Google Play since 13 December 2026",
+                header_links='  <a class="home" href="../">← Back to the home page</a>',
+                body=body, extra_css=PLAY_CSS["en"],
+                copyright=COPY_PLAY["en"])
+
+
 # ---------------------------------------------------------------- Archiv
 def detail_content(lang, v):
     """Lead-Absatz + alle Inhaltskarten außer Lead und „Gut zu wissen“, eine Ebene tiefer."""
@@ -1533,7 +1633,7 @@ def build_archive(lang):
         lead = f"""  <section class="card lead">
     <h2>Was BookSafe alles kann</h2>
     <p>Hier stehen die Neuerungen aller früheren Versionen, von der neuesten zur ältesten. Zusammen zeigen sie, was in BookSafe steckt — vom Scannen und den Reihen über Ausleihen, Wunschliste und Statistik bis zu iCloud-Sync, Apple Watch und den Filmen im Jahresrückblick.</p>
-    <p>Jede Beschreibung gibt den Stand ihrer Version wieder; manches wurde seither weiter ausgebaut. Was die aktuelle Version bringt, steht auf der <a href="../neu-in-1-16/">Seite zu Version 1.16</a>. BookSafe für Android gibt es seit Version 1.12 bei Google Play; Android ist inzwischen ebenfalls bei Version 1.16. Dieses Archiv beschreibt die Versionen für iPhone, iPad und Apple Watch.</p>
+    <p>Jede Beschreibung gibt den Stand ihrer Version wieder; manches wurde seither weiter ausgebaut. Was die aktuelle Version bringt, steht auf der <a href="../neu-in-1-17/">Seite zu Version 1.17</a>. BookSafe für Android gibt es seit Version 1.12 bei Google Play; Android ist inzwischen ebenfalls bei Version 1.17. Dieses Archiv beschreibt die Versionen für iPhone, iPad und Apple Watch.</p>
     <nav class="version-nav" aria-label="Versionen">
 {nav}
     </nav>
@@ -1542,7 +1642,7 @@ def build_archive(lang):
         lead = f"""  <section class="card lead">
     <h2>Everything BookSafe can do</h2>
     <p>Here are the new features of every earlier version, newest first. Together they show what BookSafe has to offer — from scanning and series to loans, wishlist and statistics, all the way to iCloud sync, Apple Watch and the Year in Review films.</p>
-    <p>Each description reflects the state of its version; some things have been developed further since. What the current version brings is on the <a href="../whats-new-1-16/">version 1.16 page</a>. BookSafe for Android has been on Google Play since version 1.12; Android is on version 1.16 as well. This archive describes the versions for iPhone, iPad and Apple Watch.</p>
+    <p>Each description reflects the state of its version; some things have been developed further since. What the current version brings is on the <a href="../whats-new-1-17/">version 1.17 page</a>. BookSafe for Android has been on Google Play since version 1.12; Android is on version 1.17 as well. This archive describes the versions for iPhone, iPad and Apple Watch.</p>
     <nav class="version-nav" aria-label="Versions">
 {nav}
     </nav>
@@ -1559,26 +1659,28 @@ def build_archive(lang):
     body = "\n" + lead + "\n\n" + "\n\n".join(cards) + "\n\n" + store + "\n"
     if de:
         return page(lang, path="versionen/", depth=1, title="BookSafe — Ältere Versionen",
-                    description="Archiv aller früheren BookSafe-Versionen von 0.4 bis 1.15: was jede Version neu gebracht hat — und damit alles, was die App kann.",
+                    description="Archiv aller früheren BookSafe-Versionen von 0.4 bis 1.16: was jede Version neu gebracht hat — und damit alles, was die App kann.",
                     og_title="BookSafe — Ältere Versionen",
-                    og_desc="Alle früheren Versionen im Überblick: Neuerungen, Verbesserungen und Fehlerbehebungen von 0.4 bis 1.15.",
+                    og_desc="Alle früheren Versionen im Überblick: Neuerungen, Verbesserungen und Fehlerbehebungen von 0.4 bis 1.16.",
                     alternates={"de": "versionen/", "en": "en/versions/"},
-                    h1="Ältere Versionen", sub="Alles, was BookSafe von Version 0.4 bis 1.15 dazugelernt hat",
-                    header_links='  <a class="home" href="../neu-in-1-16/">← Neu in Version 1.16</a>',
+                    h1="Ältere Versionen", sub="Alles, was BookSafe von Version 0.4 bis 1.16 dazugelernt hat",
+                    header_links='  <a class="home" href="../neu-in-1-17/">← Neu in Version 1.17</a>',
                     body=body, extra_css=EXTRA_CSS + CSS_110 + CSS_112 + PLAY_CSS["de"],
                     copyright=COPY_PLAY["de"])
     return page(lang, path="en/versions/", depth=2, title="BookSafe — Earlier versions",
-                description="Archive of every earlier BookSafe version from 0.4 to 1.15: what each version added — and with it, everything the app can do.",
+                description="Archive of every earlier BookSafe version from 0.4 to 1.16: what each version added — and with it, everything the app can do.",
                 og_title="BookSafe — Earlier versions",
-                og_desc="All earlier versions at a glance: new features, improvements and fixes from 0.4 to 1.15.",
+                og_desc="All earlier versions at a glance: new features, improvements and fixes from 0.4 to 1.16.",
                 alternates={"de": "versionen/", "en": "en/versions/"},
-                h1="Earlier versions", sub="Everything BookSafe learned from version 0.4 to 1.15",
-                header_links='  <a class="home" href="../whats-new-1-16/">← What’s new in version 1.16</a>',
+                h1="Earlier versions", sub="Everything BookSafe learned from version 0.4 to 1.16",
+                header_links='  <a class="home" href="../whats-new-1-17/">← What’s new in version 1.17</a>',
                 body=body, extra_css=EXTRA_CSS + CSS_110 + CSS_112 + PLAY_CSS["en"],
                 copyright=COPY_PLAY["en"])
 
 
 OUT = {
+    "neu-in-1-17/index.html": build_117("de"),
+    "en/whats-new-1-17/index.html": build_117("en"),
     "neu-in-1-16/index.html": build_116("de"),
     "en/whats-new-1-16/index.html": build_116("en"),
     "neu-in-1-15/index.html": build_115("de"),
