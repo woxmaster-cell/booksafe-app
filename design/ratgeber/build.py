@@ -343,7 +343,7 @@ def build():
     }
     jsonld = [jsonld, breadcrumbs(("Ratgeber", BASE))]
     doc = page(url=BASE, rel="../", title="BookSafe Ratgeber: rund ums Lesen und Sammeln",
-               description="Kurze Ratgeber zur eigenen Bibliothek: Neuerscheinungen, Buchreihen, der Stapel ungelesener Bücher, Leihfristen, Bücher erfassen und das Lesejahr.",
+               description="Kurze Ratgeber zur eigenen Bibliothek: Neuerscheinungen, Buchreihen, der Stapel ungelesener Bücher, Leihfristen, Bücher erfassen, das Lesejahr und das Leseziel.",
                h1="Ratgeber rund ums Lesen und Sammeln", sub="Kurze Antworten auf Fragen, die sich jede Leserin und jeder Leser irgendwann stellt.",
                kicker="BookSafe", body=content, jsonld=jsonld)
     target = ROOT / "ratgeber" / "index.html"

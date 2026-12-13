@@ -21,6 +21,17 @@ Jahresrückblicks auf Android oder bei Google Play.
 Die englische Fassung (12.12.2026) ist die statische Seite
 en/guide/reading-year-review/index.html. Dieser Generator schreibt sie nicht.
 Er setzt im deutschen Artikel nur die hreflang-Zeilen.
+
+Leseziel (13.12.2026): index.html (Heute-Tab mit Jahresziel, Spruch des Tages,
+iPad-Karten, iPhone-Duo-Alt mit Lese-Challenge, Statistiken und Lesestreak,
+jährliche Lese-Challenge mit eigenem Ziel, Kennzahlen des Rückblicks),
+neu-in-1-2 (Abgebrochen zählt nicht für Statistik, Jahresziel, Lesestreak),
+neu-in-1-6 (Heute und Statistik aufgeklappt zweispaltig), neu-in-1-10
+(Meilenstein-Stempel), neu-in-1-11 (fünf Challenge-Stempel), neu-in-1-13
+(erneutes Lesen zählt für Jahresziel, Jahresrückblick und Stempel),
+neu-in-1-14 (Nachfrage beim erneuten Lesen, „Gelesen · 2×“, Durchgang auf Heute).
+Kein Satz dazu, wie Jahresziel, Lese-Challenge oder Stempel unter Android
+funktionieren. Der SuB-Artikel bleibt der Ort für den Stapel.
 """
 import datetime
 
@@ -222,6 +233,60 @@ ARTICLES = [
       <li>Drei Lieblingsbücher kommen aufs Podest: Gold, Silber und Bronze. Die Bestbewerteten sind der Vorschlag.</li>
       <li>Der Film hat fünf Designs, jedes mit eigener Musik. Teilen geht als Übersicht, als Video oder als einzelne Bilder, bis zu zehn Seiten auf einmal.</li>
       <li>Die Designs siehst du auf der Startseite unter <a href="/#filmdesigns">Filmdesigns</a>.</li>
+    </ul>
+""",
+    },
+    {
+        "slug": "leseziel",
+        "title": "Leseziel fürs neue Jahr: die Challenge auf dem Heute-Bildschirm | BookSafe",
+        "description": "Leseziel fürs neue Jahr: Die Lese-Challenge auf dem Heute-Bildschirm zeigt dir, wie viele Bücher du gelesen hast, ob du im Plan liegst und was nicht zählt.",
+        "h1": "Leseziel fürs neue Jahr",
+        "sub": "Die Lese-Challenge auf dem Heute-Bildschirm, und was dafür zählt.",
+        "teaser": "Was die Challenge auf Heute zeigt, welche Bücher zählen und welche Stempel dazugehören.",
+        "published": datetime.date(2026, 12, 13),
+        "body": """
+    <p class="lead">Ein neues Jahr fängt oft mit einem Vorsatz an, und der Stapel im Regal ist schon da. Ein Leseziel hilft, wenn es erreichbar ist. Wähl eine Zahl, die du für dieses Jahr halten kannst. In BookSafe liegt das Ziel auf dem Heute-Bildschirm. Die Lese-Challenge dort zeigt, wie viele Bücher du dieses Jahr gelesen hast und ob du im Plan liegst.</p>
+
+    <h3>Was das Ziel tragen soll</h3>
+    <p>Die Lese-Challenge ist jährlich und hat ein eigenes Ziel. Du setzt dir die Zahl selbst. Maßstab sind die Bücher, die du zu Ende liest. Der Stapel, der noch wartet, ist eine andere Zahl. Wie du ihn kleiner machst, steht im Ratgeber <a href="../sub-abbauen/">SuB abbauen</a>.</p>
+    <p>Die gelesenen Bücher aus dem Jahresrückblick sind ein ruhiger Maßstab, wenn du die Zahl kennst. Der Rückblick nennt Bücher, Seiten, Top-Genre, den produktivsten Monat und das längste Buch. Wie du daraus drei Bücher aufs Podest setzt und das Jahr teilst, steht im Ratgeber <a href="../lesejahr-rueckblick/">Dein Lesejahr zurückblicken</a>. Für den Vorsatz reicht eine Frage: welche Zahl würdest du im Dezember noch unterschreiben?</p>
+    <p>Auf dem Heute-Bildschirm siehst du über das Jahr, ob du im Plan liegst. Im Frühjahr zeigt dir die Challenge, ob der Januar-Vorsatz noch zu deinem Tempo passt.</p>
+
+    <h3>Die Lese-Challenge auf dem Heute-Bildschirm</h3>
+    <p>Der Heute-Tab begrüßt dich mit einem Tagesblatt. Darauf stehen dein Jahresziel, das Buch, das du gerade liest, und deine nächsten Termine. Jeden Tag gibt es einen neuen, kuratierten Spruch des Tages, in täglich wechselnder Kartengestaltung.</p>
+    {SHOT:de-today|Heute-Bildschirm in BookSafe mit Spruch des Tages, Lese-Challenge und aktuellem Buch|Heute mit Lese-Challenge}
+    <p>Auf dem iPad ist Heute zweispaltig, mit den Karten „Was ansteht“ und „Zuletzt beendet“. Auf dem iPhone Duo ist der Heute-Tab aufgeklappt zweispaltig, mit der Lese-Challenge und der Am-Lesen-Liste. Aufgeklappt nutzen „Heute“ und die Statistik die Breite zweispaltig.</p>
+    <p>BookSafe führt dazu Statistiken und einen Lesestreak. Die Lese-Challenge ist die jährliche Zahl mit eigenem Ziel.</p>
+
+    <h3>Was für das Jahresziel zählt</h3>
+    <p>Die Challenge zählt die Bücher, die du in diesem Jahr gelesen hast. Ein Buch, das du als „Abgebrochen“ markierst, verschwindet aus „Am Lesen“ und zählt nicht als gelesen: nicht in der Statistik, nicht im Jahresziel und nicht im Lesestreak. In der Übersicht der Statistiken bekommt es eine eigene Zeile, getrennt von „Gelesen“. Der Stapel wird damit kleiner, und die Zahl im Jahresziel bleibt bei den Büchern, die du gelesen hast. Den Umgang mit dem Stapel beschreibt der Ratgeber <a href="../sub-abbauen/">SuB abbauen</a>.</p>
+    <p>Liest du ein Buch noch einmal, zählt der neue Durchgang für sich. Über „Weitere Aktionen“ startest du ein gelesenes Buch erneut. Es steht dann auf „Am Wiederlesen“, bei Hörbüchern auf „Am Wiederhören“. Jeder Durchgang zählt für Jahresziel, Jahresrückblick und Stempel. Im Buchdetail siehst du alle Lesedurchgänge mit Datum und deinem Eindruck.</p>
+    <p>Setzt du ein gelesenes oder gehörtes Buch wieder auf „Am Lesen“ oder „Ungelesen“, fragt BookSafe, ob du es erneut liest oder hörst. Deine erste Lesung bleibt erhalten und zählt weiter. War es nur ein Versehen, bleibt alles, wie es war.</p>
+    <p>Wie oft du ein Buch gelesen hast, steht in der Bibliothek und im Buchdetail als „Gelesen · 2×“. Im Buch siehst du die Sitzungen je Lesedurchgang. Auf Heute steht beim laufenden Buch der Durchgang. Unter Statistiken werden die wiedergelesenen Bücher gezählt.</p>
+
+    <h3>Stempel zur Challenge</h3>
+    <p>Im Stempelbuch tippst du einen Stempel an und siehst, wie du ihn bekommst und wie weit du bist. Das gilt für alle Stempel im Stempelbuch.</p>
+    <ul>
+      <li><strong>Wälzer</strong> für ein Buch mit mindestens 1000 Seiten.</li>
+      <li><strong>Sprint</strong> für ein Buch in unter drei Stunden, gemessen mit dem Lese-Timer.</li>
+      <li><strong>SuB-Retter</strong> für ein Buch, das mindestens ein Jahr ungelesen lag.</li>
+      <li><strong>100 Seiten an einem Tag.</strong></li>
+      <li><strong>Lesemonat</strong> für vier beendete Bücher im selben Kalendermonat.</li>
+    </ul>
+    <p>Die Schwellen gehören zu diesen Stempeln. Dein Jahresziel bleibt die eigene Zahl der Lese-Challenge.</p>
+    <p>Dazu kommen Stempel für Lesemeilensteine: Bücher-Stempel bis 200, drei Exzellent-Stempel im Look des Exzellent-Siegels für dein erstes, zehntes und 25. Buch mit sechs Sternen, und zwei Stempel für 10.000 und 25.000 gelesene Seiten. Wer schon so weit ist, bekommt sie sofort. Weitere Stempel liegen im selben Buch. Auch bei ihnen zeigt ein Tipp, wie du sie bekommst und wie weit du bist.</p>
+
+    <h3>Vom laufenden Jahr zum Rückblick</h3>
+    <p>Auf Heute begleitet dich das Jahresziel durch das Jahr. Am Jahresende macht BookSafe aus deinen gelesenen Büchern einen Rückblick: Bücher, Seiten, Top-Genre, produktivster Monat und längstes Buch. Die Top 3 mit Medaillen und der Film in fünf Designs stehen im Ratgeber <a href="../lesejahr-rueckblick/">Dein Lesejahr zurückblicken</a>. Ein weiterer Lesedurchgang zählt für diesen Rückblick mit, ebenso fürs Jahresziel und für die Stempel.</p>
+    <p>Trag das Buch ein, wenn du es ausliest, solange das Jahr läuft. So bleibt es in der Challenge und in der Bilanz. Wie die Bücher in die Bibliothek kommen, steht im Ratgeber <a href="../buecher-erfassen/">Eigene Bücher erfassen</a>.</p>
+
+    <h3>Kurz zusammengefasst</h3>
+    <ul>
+      <li>Wähl ein Jahresziel, das du halten kannst. Die Lese-Challenge hat ein eigenes Ziel.</li>
+      <li>Auf dem Heute-Bildschirm siehst du, wie viele Bücher du dieses Jahr gelesen hast und ob du im Plan liegst.</li>
+      <li>„Abgebrochen“ zählt nicht für Statistik, Jahresziel und Lesestreak. Ein erneuter Durchgang zählt für Jahresziel, Jahresrückblick und Stempel.</li>
+      <li>Im Stempelbuch siehst du zu jedem Stempel, wie du ihn bekommst. Fünf Challenge-Stempel haben feste Schwellen, vom Wälzer bis zum Lesemonat.</li>
+      <li>Den Stapel behandelst du im Ratgeber <a href="../sub-abbauen/">SuB abbauen</a>. Die Bilanz am Jahresende steht im Ratgeber <a href="../lesejahr-rueckblick/">Dein Lesejahr zurückblicken</a>.</li>
     </ul>
 """,
     },
