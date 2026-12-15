@@ -283,9 +283,12 @@ def build():
             out.append(shot(rel, *spec.split("|")) + rest)
         others = [o for o in ARTICLES if o is not a]
         more = "\n".join(f'    <a href="../{o["slug"]}/">{html.escape(o["h1"])}</a>' for o in others)
+        meta = f"Sisofa · {datum.strftime('%d.%m.%Y')}"
+        if geaendert != datum:
+            meta += f", aktualisiert {geaendert.strftime('%d.%m.%Y')}"
         content = f"""  <section class="card">
 {''.join(out)}
-    <p class="meta">Sisofa · {datum.strftime('%d.%m.%Y')}</p>
+    <p class="meta">{meta}</p>
   </section>
 
 {cta(rel)}
