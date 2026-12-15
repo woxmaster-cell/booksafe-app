@@ -274,6 +274,7 @@ def build():
         rel = "../../"
         url = f"{BASE}{a['slug']}/"
         datum = a.get("published", PUBLISHED)
+        geaendert = a.get("modified", datum)
         body = a["body"].replace("{SHOT:", "\x00").split("\x00")
         # Platzhalter {SHOT:name|alt|caption} → Bild
         out = [body[0]]
@@ -300,7 +301,7 @@ def build():
             "description": a["description"],
             "inLanguage": "de",
             "datePublished": datum.isoformat(),
-            "dateModified": datum.isoformat(),
+            "dateModified": geaendert.isoformat(),
             "author": publisher,
             "publisher": publisher,
             "mainEntityOfPage": url,

@@ -32,6 +32,13 @@ neu-in-1-6 (Heute und Statistik aufgeklappt zweispaltig), neu-in-1-10
 neu-in-1-14 (Nachfrage beim erneuten Lesen, „Gelesen · 2×“, Durchgang auf Heute).
 Kein Satz dazu, wie Jahresziel, Lese-Challenge oder Stempel unter Android
 funktionieren. Der SuB-Artikel bleibt der Ort für den Stapel.
+
+Bücher erfassen, Ausbau (15.12.2026): dateModified 2026-12-15, datePublished
+bleibt 2026-10-19. Belege nur aus index.html, en/index.html, neu-in-1-*,
+versionen/index.html, presse/index.html, support/index.html und
+supportandroid/index.html. Die Website nennt 1.17 als aktuelle Version.
+Keine Namen anderer Programme. Kein Satz zu Jahresrückblick, Jahresziel,
+Lese-Challenge oder Stempeln.
 """
 import datetime
 
@@ -156,26 +163,58 @@ ARTICLES = [
     },
     {
         "slug": "buecher-erfassen",
-        "title": "Eigene Bücher erfassen: die Bibliothek per ISBN-Scan | BookSafe",
-        "description": "So erfasst du Bücher schnell: ISBN scannen, Daten aus Katalogen, Standort im Regal und Listen aus anderen Apps übernehmen.",
+        "title": "Bücher per ISBN scannen: die eigene Bibliothek erfassen | BookSafe",
+        "description": "Bücher per ISBN scannen: Barcode oder gedruckte Nummer, Titelsuche, Standort im Regal, CSV-Import mit Bewertung und Notizen, Export als CSV oder PDF.",
         "h1": "Eigene Bücher erfassen: die Bibliothek per ISBN-Scan",
         "sub": "Vom Regal in die App, ein Buch nach dem anderen oder alle auf einmal.",
         "teaser": "ISBN scannen, Standort festhalten, bestehende Listen übernehmen und die Daten sichern.",
+        "modified": datetime.date(2026, 12, 15),
         "body": """
-    <p class="lead">Eine eigene Bücherliste lohnt sich: Du kaufst nichts doppelt, findest Bücher im Regal wieder, und sie erinnert dich, welche Bücher aus der Bücherei zurückmüssen. Der Aufwand ist kleiner, als er aussieht.</p>
+    <p class="lead">Eine eigene Bücherliste lohnt sich: Du kaufst nichts doppelt, findest Bücher im Regal wieder, und sie erinnert dich, welche Bücher aus der Bücherei zurückmüssen.</p>
 
     <h3>Die ISBN ist der Schlüssel</h3>
-    <p>Fast jedes Buch trägt eine ISBN, meist als Strichcode auf der Rückseite. In BookSafe hältst du die Kamera darauf, und Titel, Autor, Cover, Verlag und Erscheinungsdatum kommen aus Bibliothekskatalogen. Ist der Strichcode beschädigt oder überklebt, liest der Scanner auch die gedruckte Nummer darüber. Ältere Bücher ohne ISBN findest du über die Titelsuche oder trägst sie von Hand ein.</p>
+    <p>Die ISBN steht als Strichcode auf der Rückseite. In „Buch hinzufügen“ stehen die ISBN-Eingabe und der Scanner ganz oben, der Rest füllt sich automatisch. Du tippst auf das „+“ und hältst die Kamera auf den Code. Titel, Autor, Cover und Beschreibung werden automatisch geladen. Verlag, Genre und Erscheinungsdatum kommen aus mehreren Buchdatenbanken dazu.</p>
+    <p>Ist der Strichcode beschädigt, überklebt oder gar nicht vorhanden, liest der Scanner in demselben Durchgang die gedruckte ISBN auf dem Umschlag oder im Impressum. Eine erkannte Zahl wird nur übernommen, wenn ihre Prüfziffer stimmt. Stehen mehrere mögliche Nummern auf der Seite, fragt der Scanner nach, statt zu raten.</p>
+    <p>Doppelte Bücher erkennt BookSafe, bevor sie in der Bibliothek landen. Findet sich zu einer ISBN nichts, geht es direkt zur Titelsuche. Englischsprachige ISBNs sucht die App in weiteren Katalogen.</p>
+    <p>Die Deutsche Nationalbibliothek gehört zu diesen Katalogen. Ist ihr Katalog gestört, weicht BookSafe auf ein zweites Datenformat aus. Antwortet die Bibliothek gar nicht, sagt die App das, statt zu melden, das Buch stehe in keinem Katalog. Beim Hinzufügen per ISBN und bei „Buchdaten erneut suchen“ sagt sie ebenfalls Bescheid, wenn gerade keine Antwort kommt. Die Titel- und Autorensuche zeigt einen Hinweis statt „Keine Treffer“, auch wenn nur englische Ausgaben gefunden wurden und deutsche fehlen können. Deutsche Ausgaben britischer Verlage werden per ISBN gefunden.</p>
     {SHOT:de-library|Bibliothek in BookSafe mit Covern, Autoren und Lesestatus|Die Bibliothek}
 
+    <h3>Wenn die Nummer nicht reicht</h3>
+    <p>Ältere Bücher ohne ISBN findest du über die Titelsuche. In „Buch hinzufügen“ tippst du auf die Lupe. Die Trefferliste zeigt die Ausgaben einzeln, als gebundenes Buch, Taschenbuch, E-Book oder Hörbuch, mit Jahr und Ausführung. Die Lupe neben dem Autor-Feld findet die Bücher dieses Autors und übernimmt den gewählten Treffer mit allen Daten. Suchst du nach einem Reihennamen, findet BookSafe die deutschen Bände, auch wenn sie eigene Episodentitel tragen.</p>
+    <p>Du kannst ein Buch auch von Hand anlegen. Fehlt zum Speichern noch der Titel oder der Autor, sagt „Buch hinzufügen“, was fehlt. Nicht jedes Buch steht in allen Datenbanken. Cover, Titel, Beschreibung und die übrigen Felder bearbeitest du in der Detailansicht. Bei Sammelbänden und Anthologien ohne Autor im Katalog übernimmt BookSafe den Herausgeber als Autor.</p>
+    <p>Unter „Weitere Angaben“ trägst du schon beim Anlegen Verlag, Erscheinungsdatum, Erstveröffentlichung, Originaltitel, Übersetzung, Sprachen und Beschreibung ein. Was du selbst einträgst oder von Hand änderst, überschreibt die Automatik nicht.</p>
+    <p>Das Cover wählst du in „Buch hinzufügen“ gleich mit, aus der Fotobibliothek oder direkt abfotografiert. Beim Abfotografieren schneidet BookSafe das Cover zu. Im Buchdetail geht beides unter „Cover ändern“. Ein Cover, das du selbst ausgewählt hast, bleibt deine Wahl.</p>
+
     <h3>Den Standort gleich mitspeichern</h3>
-    <p>Wer mehrere Regale hat, trägt beim Erfassen den Ort und das Fach ein, etwa „Wohnzimmer, Fach 2“. Die Suche findet Bücher dann auch über den Standort.</p>
+    <p>Im Buchdetail und beim Hinzufügen hältst du fest, wo ein gedrucktes Buch steht: ein selbst benannter Ort wie „Regal Wohnzimmer“ und, wenn du magst, ein Fach. Orte und Fächer, die du schon vergeben hast, stehen zur Auswahl. Die Bibliothekssuche findet Bücher auch über den Standort. Stehen Standortangaben in einer importierten Datei, übernimmt BookSafe sie.</p>
+    <p>In der Sektion „Standort &amp; eigene Listen“ ordnest du das Buch einer selbst benannten Liste zu, etwa „Herbstbücher“ oder „Urlaub 2027“. Das geht im Buchdetail und schon beim Hinzufügen. Ein Buch darf in mehreren Listen stehen.</p>
 
     <h3>Schon eine Liste woanders?</h3>
-    <p>Wer seine Bücher bisher in einer anderen Buch-App geführt hat, exportiert dort eine CSV-Datei und importiert sie in BookSafe. Bei den Exporten gängiger Buch-Apps kommen Bewertungen, Lesestatus, Lesedaten und Notizen mit. Eine reine ISBN-Liste funktioniert ebenfalls.</p>
+    <p>Hast du deine Bücher bisher in einer anderen Buch-App geführt, exportierst du dort eine CSV-Datei und importierst sie in BookSafe. Der Import übernimmt je Buch Bewertung, Lesestatus, Lesedaten, Regale bzw. Tags, Rezension und Notizen, Reihe und Band, Format und Leihe. Eine reine ISBN-Liste funktioniert ebenfalls: Steht in der Datei nur die ISBN, ergänzt die Online-Suche Titel, Cover und die übrigen Buchdaten. Bücher ohne ISBN kommen mit.</p>
+    <p>Was BookSafe selbst nicht kennt, etwa Kaufangaben, landet als eigener Block in der Notiz des Buchs. Eine Bewertung auf einer Zehnerskala wird auf fünf Sterne umgerechnet. Führende Nullen, die beim Bearbeiten der Datei verloren gegangen sind, repariert BookSafe. Der Import erkennt ein weiteres Dateiformat, liest mehr Datumsangaben und übernimmt den Lagerort als Standort.</p>
+    <p>In den Einstellungen unter „Daten-Import“ erkennt BookSafe auch CSV-Kataloge einer E-Book-Verwaltung, einschließlich Büchern ohne ISBN. Titel und Autor bleiben so, wie du sie dort gepflegt hast.</p>
+    <p>Den Stapel behandelst du im Ratgeber <a href="../sub-abbauen/">SuB abbauen</a>, die Rückgabe im Ratgeber <a href="../buecherei-leihfristen/">Bücherei-Bücher rechtzeitig zurückgeben</a>.</p>
+
+    <h3>Reihe und Ausgabe beim Erfassen</h3>
+    <p>BookSafe erkennt Buchreihen und Bandnummern aus mehreren Bibliothekskatalogen, darunter die Deutsche Nationalbibliothek. Sonderbände wie „Band 8,5“ werden beim Scannen erkannt, etwa als „8,5 von 9“ angezeigt, und lassen sich von Hand eingeben. Unter „Reihe“ trägst du beim Anlegen den Band und „Bände gesamt“ ein. Was du selbst einträgst, überschreibt die Automatik nicht. Eine ISBN, die zu einer Sammelbox gehört, wird als Box angelegt statt als Band 1.</p>
+    <p>Die falsche Ausgabe, etwa das E-Book statt des Taschenbuchs, tauschst du im Buchdetail unter „Weitere Aktionen → Ausgabe wechseln“. Eine Vorschau zeigt vorher, was sich ändert. Lesestatus, Bewertung, Notizen, Lesesitzungen, Standort und eigene Listen bleiben erhalten, ein eigenes Cover-Foto ebenfalls, solange du nicht das neue Cover wählst. Das gilt für Bücher einer Reihe. Wie die Bände in der richtigen Reihenfolge zusammenstehen, steht im Ratgeber <a href="../buchreihe-reihenfolge/">Buchreihen in der richtigen Reihenfolge lesen</a>.</p>
 
     <h3>Die eigenen Daten sichern</h3>
-    <p>BookSafe braucht kein Konto. Auf iPhone und iPad gleicht sich die Bibliothek über deine private iCloud ab. Auf Android bleibt sie auf dem Gerät; ein Backup vom iPhone übernimmst du als Datei im Tab „Optionen“. Export als CSV oder PDF geht auf beiden.</p>
+    <p>BookSafe braucht kein Konto. Deine Bibliothek liegt auf dem Gerät. Auf iPhone und iPad gleicht sie sich über deine private iCloud ab, über Apples CloudKit, wenn du auf beiden Geräten mit derselben Apple-ID angemeldet bist und iCloud für BookSafe aktiviert ist. Den Status siehst du in den Einstellungen der App. Abschalten kannst du den Abgleich in den iOS-Einstellungen. Die App funktioniert auch ohne iCloud und offline. Auf dem iPhone ist die Bibliothek außerdem im iPhone-Backup enthalten. iCloud gibt es nur auf iPhone und iPad.</p>
+    <p>Auf Android bleibt die Bibliothek auf dem Gerät. Einen laufenden Abgleich mit dem iPhone gibt es nicht. Du sicherst alles als Datei und übernimmst ein Backup vom iPhone im Tab „Optionen“. Ist auf dem Smartphone die Android-Sicherung eingeschaltet, ist BookSafe darin enthalten. Export als CSV oder PDF geht auf beiden: auf dem iPhone über „Einstellungen → Daten-Export“, auf Android über „Daten-Export“.</p>
+    <p>Der CSV-Export nimmt Eindruck, eigene Listen, Standort und Leihe mit. BookSafe erkennt seine eigene Exportdatei beim erneuten Import. Der PDF-Export nimmt die Cover aus den auf dem Gerät gespeicherten Miniaturen, auch ohne Netz.</p>
+    <p>Die Bibliothek lässt sich als eine Datei sichern: alle Bücher mit ihren Daten, die Lesesitzungen und die Cover, die du selbst aus der Fotomediathek gewählt hast. Auf einem neuen Gerät wählst du die Datei, siehst eine Vorschau und bestätigst. Die Wiederherstellung füllt nur Lücken und überschreibt nichts. Lesefortschritt und Lesestatus werden dabei nie zurückgesetzt.</p>
+    <p>Kamerabilder vom Scan werden nicht gespeichert und nicht übertragen. Auf Android nutzt der Scanner Google ML Kit für den ISBN-Scan, die Texterkennung und den Cover-Scanner und sendet Diagnosedaten an Google. Was dabei an Google geht, steht auf der Seite <a href="/supportandroid/">BookSafe für Android</a>. Zum Abgleich über iCloud steht das Nähere unter <a href="/support/">Support</a>.</p>
+
+    <h3>Kurz zusammengefasst</h3>
+    <ul>
+      <li>Scanne den Barcode oder die gedruckte ISBN. Titel, Autor, Cover und die übrigen Angaben kommen aus den Katalogen.</li>
+      <li>Ohne Treffer suchst du per Titel oder Autor, oder du legst das Buch von Hand an und ergänzt „Weitere Angaben“.</li>
+      <li>Trag Ort und Fach gleich mit ein. Die Suche findet das Buch danach auch über den Standort.</li>
+      <li>Eine CSV übernimmt Bewertung, Lesedaten und Notizen. Eine Datei nur mit ISBN reicht ebenfalls.</li>
+      <li>iCloud gibt es nur auf iPhone und iPad. Auf Android bleibt die Bibliothek auf dem Gerät; ein Backup vom iPhone kommt als Datei im Tab „Optionen“.</li>
+      <li>Export als CSV oder PDF geht auf beiden. Auf Android nutzt der Scanner Google ML Kit, dazu <a href="/supportandroid/">BookSafe für Android</a>.</li>
+    </ul>
 """,
     },
     {
