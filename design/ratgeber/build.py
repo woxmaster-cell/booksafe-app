@@ -274,6 +274,7 @@ def build():
         rel = "../../"
         url = f"{BASE}{a['slug']}/"
         datum = a.get("published", PUBLISHED)
+        geaendert = a.get("modified", datum)
         body = a["body"].replace("{SHOT:", "\x00").split("\x00")
         # Platzhalter {SHOT:name|alt|caption} → Bild
         out = [body[0]]
@@ -282,9 +283,12 @@ def build():
             out.append(shot(rel, *spec.split("|")) + rest)
         others = [o for o in ARTICLES if o is not a]
         more = "\n".join(f'    <a href="../{o["slug"]}/">{html.escape(o["h1"])}</a>' for o in others)
+        meta = f"Sisofa · {datum.strftime('%d.%m.%Y')}"
+        if geaendert != datum:
+            meta += f", aktualisiert {geaendert.strftime('%d.%m.%Y')}"
         content = f"""  <section class="card">
 {''.join(out)}
-    <p class="meta">Sisofa · {datum.strftime('%d.%m.%Y')}</p>
+    <p class="meta">{meta}</p>
   </section>
 
 {cta(rel)}
@@ -300,7 +304,7 @@ def build():
             "description": a["description"],
             "inLanguage": "de",
             "datePublished": datum.isoformat(),
-            "dateModified": datum.isoformat(),
+            "dateModified": geaendert.isoformat(),
             "author": publisher,
             "publisher": publisher,
             "mainEntityOfPage": url,
