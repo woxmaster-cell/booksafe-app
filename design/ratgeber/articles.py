@@ -39,6 +39,14 @@ versionen/index.html, presse/index.html, support/index.html und
 supportandroid/index.html. Die Website nennt 1.17 als aktuelle Version.
 Keine Namen anderer Programme. Kein Satz zu Jahresrückblick, Jahresziel,
 Lese-Challenge oder Stempeln.
+
+Bücherei-Leihfristen, Ausbau (16.12.2026): dateModified 2026-12-16,
+datePublished bleibt 2026-10-19. Belege nur aus index.html, en/index.html,
+neu-in-1-*, versionen/index.html, presse/index.html, support/index.html und
+supportandroid/index.html. Die Website nennt 1.17 als aktuelle Version.
+Kein Satz zu Jahresrückblick, Jahresziel, Lese-Challenge oder Stempeln.
+Auf Android nur, was supportandroid belegt. Keine Widgets: Startseite,
+Support und Presse.
 """
 import datetime
 
@@ -137,13 +145,15 @@ ARTICLES = [
     },
     {
         "slug": "buecherei-leihfristen",
-        "title": "Bücherei-Bücher rechtzeitig zurückgeben: Leihfristen | BookSafe",
-        "description": "So behältst du Leihfristen im Blick: Erinnerung vor dem Rückgabetag und der Ausleihbeleg als Abkürzung gegen Mahngebühren.",
+        "title": "Bücherei-Leihfrist: Erinnerung vor der Rückgabe | BookSafe",
+        "description": "Bücherei-Leihfrist im Blick: Besitz „Ausgeliehen“, Rückgabedatum, Hinweis in der Bibliothek, Mitteilung zwei Tage vorher und am Tag, Scan des Ausleihbelegs.",
         "h1": "Bücherei-Bücher rechtzeitig zurückgeben",
         "sub": "Leihfristen im Blick, ohne Mahngebühren.",
         "teaser": "Rückgabetage festhalten, rechtzeitig erinnert werden und den Ausleihbeleg als Abkürzung nutzen.",
+        "modified": datetime.date(2026, 12, 16),
         "body": """
     <p class="lead">Die Bücherei ist die günstigste Art, viel zu lesen. Nur die Rückgabetage gehen im Alltag leicht unter, besonders wenn mehrere Bücher mit verschiedenen Fristen zu Hause liegen.</p>
+    <p>Die Schritte unten beschreiben die App für iPhone und iPad. Auf Android bleibt die Bibliothek auf dem Gerät, ohne laufenden Abgleich mit dem iPhone. Was dort zur Erinnerung und zum Scanner belegt ist, steht im Abschnitt „Auf Android“ und auf der Seite <a href="/supportandroid/">BookSafe für Android</a>.</p>
 
     <h3>Was hilft</h3>
     <ul>
@@ -151,14 +161,43 @@ ARTICLES = [
       <li><strong>Das Online-Konto der Bücherei:</strong> Dort lässt sich meist auch verlängern, wenn das Buch nicht vorgemerkt ist.</li>
       <li><strong>Eine Erinnerung vor dem Tag,</strong> nicht erst am Tag selbst. Dann bleibt Zeit zum Verlängern oder Zurückbringen.</li>
     </ul>
+    <p>Der Beleg ist die Liste, die die Bücherei selbst gedruckt hat. Heb ihn auf, bis die Bücher zurück sind. Liegen mehrere Exemplare mit verschiedenen Tagen zu Hause, steht auf dem Zettel, welches wann fällig ist. Im Online-Konto siehst du denselben Stand und verlängerst dort, wenn das Buch nicht vorgemerkt ist. Die Erinnerung soll vor dem Tag kommen. Am Morgen der Rückgabe bleibt oft kein Weg mehr, weder zum Verlängern noch zum Zurückbringen.</p>
 
     <h3>Leihen in BookSafe</h3>
     <p>In BookSafe stellst du bei einem Buch den Besitz auf „Ausgeliehen“, trägst ein, von wo es kommt, zum Beispiel „Stadtbücherei“, und gibst das Rückgabedatum an. Die Bibliothek zeigt dann bei jedem Buch, wie viele Tage bis zur Rückgabe bleiben, und markiert überfällige Bücher.</p>
-    <p>Zwei Tage vor der Rückgabe und am Rückgabetag selbst kommt eine Mitteilung. Sind mehrere Bücher am selben Tag fällig, fasst BookSafe sie in einer Mitteilung zusammen.</p>
+    <p>Büchereibücher lassen sich als ausgeliehen markieren, und ein Countdown erinnert rechtzeitig an die Rückgabe. Das Buch muss dafür in der Bibliothek stehen. Wie es hineinkommt, per ISBN oder von Hand, steht im Ratgeber <a href="../buecher-erfassen/">Eigene Bücher erfassen</a>.</p>
+    <p>In der Bibliothek schaltet der Besitz-Chip mit einem Tipp zwischen Alle, Eigentum und Ausgeliehen. Steht er auf Ausgeliehen, siehst du nur die Bücher, die zurückmüssen, nicht das eigene Regal dazwischen.</p>
+    <p>Wunschliste, Besitz und Ausleihe sind getrennt. Nimmst du ein Buch von der Wunschliste, wählst du „Gekauft“ oder „Ausgeliehen“. Was du noch nicht in der Hand hast, bleibt auf der Wunschliste. Wie du angekündigte Titel dort sammelst, steht im Ratgeber <a href="../neuerscheinungen-nicht-verpassen/">Neuerscheinungen nicht verpassen</a>.</p>
+    <p>Sortierst du die Bibliothek nach Status, stehen ungelesene Leihbücher zuerst, das mit dem nächsten Rückgabedatum ganz oben. Die Leihliste zeigt den Lesestatus direkt in der Zeile und ordnet gleiche Status nach Fälligkeit. So liegt das Buch, das als Nächstes zurückmuss, nicht unter den eigenen.</p>
+    <p>Der Heute-Tab zeigt deine nächsten Termine, darunter Erscheinungen und Leih-Rückgaben. Auf dem iPad steht das zweispaltig, mit der Karte „Was ansteht“.</p>
+    <p>Ungelesene Leihbücher gehören zum Stapel, nur mit einem Datum daran. Den übrigen Stapel behandelst du im Ratgeber <a href="../sub-abbauen/">SuB abbauen</a>. Leihst du mehrere Bände einer Reihe, kommt es auf die Folge an, dazu <a href="../buchreihe-reihenfolge/">Buchreihen in der richtigen Reihenfolge lesen</a>.</p>
+    <p>Auf iPhone und iPad gibt es ein Ausleih-Widget. Es trägt die Farbwelt des Covers. Das extragroße iPad-Widget zeigt 8 Bücher. Widgets gibt es auf iPhone und iPad. Auf Android gibt es keine.</p>
+    <p>Zwei Tage vor der Rückgabe und am Rückgabetag selbst kommt eine Mitteilung. Sind mehrere Bücher am selben Tag fällig, fasst BookSafe sie in einer Mitteilung zusammen. Benachrichtigungen erscheinen auch bei geöffneter App als Banner.</p>
     {SHOT:de-library|Bibliothek in BookSafe mit Leih-Hinweisen wie „Rückgabe in 5 Tagen“ und „2 Tage überfällig“|Leihfristen in der Bibliothek}
 
     <h3>Die Abkürzung: den Beleg scannen</h3>
-    <p>Statt jede Frist einzutippen, scannst du den gedruckten Ausleihbeleg. BookSafe liest die Titel und Fristen, ordnet sie deinen Büchern zu und fragt nach, wo es unsicher ist. Nach einer Verlängerung reicht ein neuer Scan des neuen Belegs.</p>
+    <p>Statt jede Frist einzutippen, scannst du den gedruckten Ausleihbeleg. Du fotografierst ihn, und BookSafe markiert die Bücher als ausgeliehen samt Rückgabefrist. BookSafe liest die Titel und Fristen, ordnet sie deinen Büchern zu und fragt nach, wo es unsicher ist. Nach einer Verlängerung reicht ein neuer Scan des neuen Belegs.</p>
+    <p>Der Beleg bleibt die Quelle, auch nachdem die Daten in der App stehen. Hat die Bücherei verlängert, trägt der neue Zettel das neue Datum. Ein Scan dieses Zettels übernimmt die neue Frist. Wo es unsicher ist, fragt BookSafe nach.</p>
+
+    <h3>Die Frist mitnehmen</h3>
+    <p>Auf iPhone und iPad gleicht sich die Bibliothek über deine private iCloud ab, wenn du auf beiden Geräten mit derselben Apple-ID angemeldet bist und iCloud für BookSafe aktiviert ist. Die Bücher, die du als ausgeliehen markiert hast, gehen dabei mit. Den Status siehst du in den Einstellungen der App. Abschalten kannst du den Abgleich in den iOS-Einstellungen. Die App funktioniert auch ohne iCloud und offline. iCloud gibt es nur auf iPhone und iPad. Das Nähere steht unter <a href="/support/">Support</a>.</p>
+    <p>Auf iPhone und iPad übernimmt eine CSV beim Import je Buch auch die Leihe. Der CSV-Export nimmt die Leihe mit, zusammen mit Eindruck, eigenen Listen und Standort. Wie Import und Export gehen, steht im Ratgeber <a href="../buecher-erfassen/">Eigene Bücher erfassen</a>.</p>
+
+    <h3>Auf Android</h3>
+    <p>Auf Android gibt es keine Widgets und keine Uhr, und die Bibliothek bleibt auf dem Gerät. Einen laufenden Sync mit dem iPhone gibt es nicht. Ein Backup vom iPhone übernimmst du im Tab „Optionen“. Ist auf dem Smartphone die Android-Sicherung eingeschaltet, ist BookSafe darin enthalten. Über „Daten-Export“ sicherst du die Bücher als CSV oder PDF.</p>
+    <p>Mitteilungen, die <a href="/supportandroid/">BookSafe für Android</a> belegt, sind Erscheinungs-Erinnerungen. Sie werden lokal auf dem Gerät geplant. Damit sie nach einem Neustart erhalten bleiben, darf die App beim Gerätestart kurz laufen. Eine Mitteilung zwei Tage vor der Rückgabe oder am Rückgabetag ist dort nicht beschrieben. Den Scan des Ausleihbelegs beschreibt diese Seite ebenfalls nicht.</p>
+    <p>Belegt ist: Tippe auf das „+“ und scanne den ISBN-Barcode, oder lege das Buch von Hand an. Cover, Titel, Beschreibung und alle weiteren Felder bearbeitest du in der Detailansicht. Für den ISBN-Scan, die Texterkennung und den Cover-Scanner nutzt BookSafe Google ML Kit und sendet Diagnosedaten an Google. Kamerabilder werden nicht gespeichert und nicht übertragen. Was dabei an Google geht, steht auf der Seite <a href="/supportandroid/">BookSafe für Android</a>.</p>
+
+    <h3>Kurz zusammengefasst</h3>
+    <ul>
+      <li>Heb den Ausleihbeleg auf und schau ins Online-Konto, wenn du verlängern willst und das Buch nicht vorgemerkt ist.</li>
+      <li>Stell den Besitz auf „Ausgeliehen“, trag die Bücherei und das Rückgabedatum ein. Der Besitz-Chip filtert auf Ausgeliehen.</li>
+      <li>Die Bibliothek zeigt die restlichen Tage und markiert Überfälliges. Nach Status sortiert steht das nächste ungelesene Leihbuch oben.</li>
+      <li>Zwei Tage vorher und am Tag kommt eine Mitteilung, mehrere Bücher desselben Tags in einer. Heute zeigt die Leih-Rückgabe unter den nächsten Terminen.</li>
+      <li>Das Ausleih-Widget gibt es auf iPhone und iPad. Das extragroße iPad-Widget zeigt 8 Bücher. Auf Android gibt es keine Widgets.</li>
+      <li>Den gedruckten Beleg fotografierst du, statt jede Frist zu tippen. Nach dem Verlängern scannst du den neuen Beleg.</li>
+      <li>Auf Android bleibt die Bibliothek auf dem Gerät, ohne Sync mit dem iPhone. Belegt sind dort Erscheinungs-Erinnerungen, nicht die Leihfrist-Mitteilung, und der ISBN-Scanner mit Google ML Kit, nicht der Beleg-Scan.</li>
+    </ul>
 """,
     },
     {
