@@ -47,6 +47,16 @@ supportandroid/index.html. Die Website nennt 1.17 als aktuelle Version.
 Kein Satz zu Jahresrückblick, Jahresziel, Lese-Challenge oder Stempeln.
 Auf Android nur, was supportandroid belegt. Keine Widgets: Startseite,
 Support und Presse.
+
+SuB abbauen, Ausbau (17.12.2026): dateModified 2026-12-17, datePublished
+bleibt 2026-10-19. Belege nur aus index.html, neu-in-1-*, versionen/index.html,
+presse/index.html, support/index.html, supportandroid/index.html und den
+Ratgebern, vor allem leseziel. Die Website nennt 1.17 als aktuelle Version.
+Schritte für iPhone und iPad; Live-Aktivität, Widgets und Apple Watch nur
+dort, wo die Seiten sie so benennen. Auf Android nur, was supportandroid
+nennt. Kein Satz, der Jahresrückblick, Jahresziel, Lese-Challenge oder
+Stempel für Android behauptet. Sagt die Android-Seite dazu nichts, sagt
+der Artikel das so.
 """
 import datetime
 
@@ -118,29 +128,57 @@ ARTICLES = [
     },
     {
         "slug": "sub-abbauen",
-        "title": "SuB abbauen: Tipps für den Stapel ungelesener Bücher | BookSafe",
-        "description": "So baust du den SuB ab: Überblick verschaffen, auswählen, ein Leseziel setzen und ein Buch auch mal abbrechen.",
+        "title": "SuB abbauen: den Stapel ungelesener Bücher kleiner machen | BookSafe",
+        "description": "SuB abbauen: Status „Ungelesen“ und „Am Lesen“, eigene Listen statt des Stapels, Lesesitzungen auf iPhone und iPad, „Abgebrochen“ zählt nicht als gelesen.",
         "h1": "SuB abbauen: Tipps für den Stapel ungelesener Bücher",
         "sub": "Wenn der Stapel schneller wächst, als du liest.",
         "teaser": "Überblick verschaffen, bewusst auswählen, ein Jahresziel setzen und auch mal abbrechen.",
+        "modified": datetime.date(2026, 12, 17),
         "body": """
     <p class="lead">SuB steht für „Stapel ungelesener Bücher“. Fast jede Leserin und jeder Leser hat einen, und meist wächst er schneller, als er schrumpft. Das ist kein Problem, solange er Freude macht und kein schlechtes Gewissen.</p>
+    <p>Die Schritte unten beschreiben die App für iPhone und iPad. Widgets für Home- und Sperrbildschirm gibt es auf iPhone und iPad. Eine laufende Lesesitzung erscheint dort als Live-Aktivität. Auf der Apple Watch startest du sie aus der Am-Lesen-Liste. Auf Android bleibt die Bibliothek auf dem Gerät. Einen laufenden Sync zwischen Android und iPhone gibt es nicht. Was die Android-Seite zu Sitzungen und Mitteilungen nennt, steht im Abschnitt „Auf Android“ und auf der Seite <a href="/supportandroid/">BookSafe für Android</a>.</p>
 
-    <h3>1. Erst einmal zählen</h3>
-    <p>Wie groß ist der Stapel wirklich? Wer alle Bücher erfasst und als „Ungelesen“ markiert, sieht es schwarz auf weiß. In BookSafe filterst du die Bibliothek nach Status und siehst die Zahl in der Statistik. Oft ist der SuB kleiner als gefühlt, manchmal größer.</p>
+    <h3>Den Stapel erst sichtbar machen</h3>
+    <p>Trag die Bücher ein, die ungelesen bei dir liegen, und setz den Status auf <strong>„Ungelesen“</strong>. Wie ein Buch in die Bibliothek kommt, per ISBN oder von Hand, steht im Ratgeber <a href="../buecher-erfassen/">Eigene Bücher erfassen</a>. Fängst du eines an, steht es auf <strong>„Am Lesen“</strong>. Hörbücher stehen auf <strong>„Am Hören“</strong> statt auf „Am Lesen“. Ein zu Ende gelesenes Buch ist <strong>„Gelesen“</strong>.</p>
+    <p>Im Buchdetail siehst du, seit wie vielen Tagen ein Buch auf dem SuB liegt. Gezählt wird der Tag, an dem du es in BookSafe aufgenommen hast. Sortierst du die Bibliothek nach Status, stehen ungelesene Leihbücher zuerst, das mit dem nächsten Rückgabedatum ganz oben. Leihbücher gehören zum Stapel, nur mit einem Datum daran. Die Rückgabe steht im Ratgeber <a href="../buecherei-leihfristen/">Bücherei-Bücher rechtzeitig zurückgeben</a>. Filter und Sortierung von Bibliothek und Wunschliste bleiben beim Neustart erhalten.</p>
 
-    <h3>2. Kleine Stapel statt eines großen</h3>
-    <p>Eine Liste mit fünfzig Büchern lähmt eher. Besser sind kleine Auswahlen: „Herbstbücher“, „Für den Urlaub“, „Endlich lesen“. In BookSafe legst du dafür eigene Listen an und ziehst Bücher hinein. Die nächste Lektüre kommt dann aus einer Auswahl von fünf statt aus fünfzig.</p>
+    <h3>Eine kleine Liste statt des ganzen Regals</h3>
+    <p>Die nächste Lektüre kommt aus einer kurzen Auswahl, etwa „Herbstbücher“ oder „Urlaub 2027“. In BookSafe ordnest du Bücher selbst benannten Listen zu. Ein Buch darf in mehreren Listen stehen. Im Buchdetail heißt die Sektion <strong>„Standort &amp; eigene Listen“</strong>. Ein Tipp auf „Listen“ öffnet die Auswahl zum Abhaken, dort legst du auch neue Listen an. Dasselbe geht schon beim Hinzufügen eines Buchs.</p>
+    <p>Unter <strong>„Sortieren &amp; Filtern“</strong> filtert der Block „Filter nach eigenen Listen“ die Bibliothek auf eine Liste, mit der Zahl der Bücher. Die Suche findet Bücher auch über ihre Listen. Neben Liste und Kacheln gibt es die Ansicht „Eigene Listen“. Sie zeigt jede Liste als Karussell mit Covern und der Zahl der Bücher. Mehrere Bücher ordnest du auf einmal einer Liste zu.</p>
+    {SHOT:de-lists|Ansicht „Eigene Listen“ mit Cover-Karussells je Liste|Eigene Listen}
 
-    <h3>3. Ein Ziel, das passt</h3>
-    <p>Ein Jahresziel hilft, wenn es erreichbar ist. Die Lese-Challenge auf dem Heute-Bildschirm zeigt, wie viele Bücher du dieses Jahr gelesen hast und ob du im Plan liegst. Lesesitzungen mit Timer zeigen dazu, wie viel Zeit du wirklich liest.</p>
-    {SHOT:de-today|Heute-Bildschirm in BookSafe mit Spruch des Tages, Lese-Challenge und aktuellem Buch|Heute mit Lese-Challenge}
+    <h3>Ein Buch anfangen und den Stand halten</h3>
+    <p>Such dir aus der kurzen Liste ein Buch und setz es auf „Am Lesen“. Eine laufende Lesesitzung bleibt erhalten, auch wenn du die App schließt. Ein Streifen in „Heute“ und im Buchdetail bringt dich mit einem Tipp zurück.</p>
+    <p>Die Sitzung läuft mit dem Lesetimer. Als Live-Aktivität steht sie auf dem Sperrbildschirm und in der Dynamic Island, mit Cover, Titel, Startseite und der laufenden Lesezeit. Pausieren und Fortsetzen geht dort, ohne die App zu öffnen. Läuft die Sitzung auch auf der Apple Watch, zieht die Uhr mit. Mit <strong>„Beenden“</strong> öffnet BookSafe nach dem Entsperren die Eingabe der Endseite. Bei einem E-Book trägst du den Stand in Prozent ein. Beim Nachtragen reichen die gelesenen Seiten, eine Dauer musst du nicht angeben.</p>
+    <p>Im Buchdetail siehst du, bis zu welcher Seite eine Sitzung ging. Änderst du die Seitenzahl nach, verschiebt sich der Lesestand um die Differenz.</p>
+    <p>Auf der Apple Watch tippst du ein Buch in der Am-Lesen-Liste an, und die Lesesitzung läuft, auch ohne iPhone in Reichweite. Die Uhr gleicht die Sitzung später mit dem iPhone ab. Die Endseite stellst du über die Krone ein. Fortschritt und Lesezeit landen in der Statistik.</p>
 
-    <h3>4. Abbrechen ist erlaubt</h3>
-    <p>Ein Buch, das nach fünfzig Seiten nicht zündet, muss nicht zu Ende gelesen werden. Markiere es als „Abgebrochen“: Es verschwindet vom Stapel, zählt aber nicht als gelesen. So bleibt die Statistik ehrlich.</p>
+    <h3>Das Leseziel ist eine andere Zahl</h3>
+    <p>Die Lese-Challenge auf dem Heute-Bildschirm ist jährlich und hat ein eigenes Ziel. Du setzt dir die Zahl selbst. Maßstab sind die Bücher, die du zu Ende liest. Sie zeigt, wie viele Bücher du dieses Jahr gelesen hast und ob du im Plan liegst. Der Stapel, der noch wartet, ist eine andere Zahl. Was für das Ziel zählt und welche Stempel dazugehören, steht im Ratgeber <a href="../leseziel/">Leseziel fürs neue Jahr</a>. Dort ist auch der SuB-Retter erklärt, für ein Buch, das mindestens ein Jahr ungelesen lag.</p>
 
-    <h3>5. Neue Käufe bewusst</h3>
-    <p>Wer vor dem Kauf auf die eigene Liste schaut, kauft seltener doppelt. BookSafe warnt beim Erfassen, wenn ein Buch schon in der Bibliothek steht. Und was nicht sofort sein muss, kommt erst auf die Wunschliste.</p>
+    <h3>Abbrechen und den nächsten Griff wählen</h3>
+    <p>Ein Buch, das nicht zündet, muss nicht zu Ende gelesen werden. Markiere es als <strong>„Abgebrochen“</strong>. Es verschwindet aus „Am Lesen“ und zählt nicht als gelesen: nicht in der Statistik, nicht im Jahresziel und nicht im Lesestreak. In der Übersicht der Statistiken bekommt es eine eigene Zeile, getrennt von „Gelesen“.</p>
+    <p>Beendest du ein Buch, hältst du den Eindruck fest: bis zu drei Stimmungen, von spannend über gemütlich bis herzzerreißend, Punkte für Figuren, Handlung und Schreibstil, und ob du es wieder lesen würdest. Der Eindruck steht im Buchdetail. Die Bibliothek filtert nach Stimmung und nach „Wieder lesen“. Daran siehst du, wonach du als Nächstes aus dem Stapel greifen magst.</p>
+    <p>Setzt du ein gelesenes oder gehörtes Buch wieder auf „Am Lesen“ oder „Ungelesen“, fragt BookSafe, ob du es erneut liest oder hörst. Die erste Lesung bleibt erhalten und zählt weiter.</p>
+
+    <h3>Den Stapel nicht nebenbei auffüllen</h3>
+    <p>Was du noch nicht in der Hand hast, bleibt auf der Wunschliste. Doppelte Bücher erkennt BookSafe, bevor sie in der Bibliothek landen. Wie du angekündigte Titel dort sammelst, steht im Ratgeber <a href="../neuerscheinungen-nicht-verpassen/">Neuerscheinungen nicht verpassen</a>.</p>
+    <p>Liegt eine Reihe ungelesen im Regal, kommt es auf die Folge an. Unter „Weitere Bände der Reihe“ siehst du, welche Bände du noch nicht hast. Band und Reihenfolge stehen im Ratgeber <a href="../buchreihe-reihenfolge/">Buchreihen in der richtigen Reihenfolge lesen</a>. Das Buch, das am längsten ungelesen liegt, zeigt der Film im Jahresrückblick. Wie der Rückblick aufgebaut ist, steht im Ratgeber <a href="../lesejahr-rueckblick/">Dein Lesejahr zurückblicken</a>.</p>
+
+    <h3>Auf Android</h3>
+    <p>Auf Android wird die Bibliothek nur auf dem Gerät gespeichert. Dazu gehören Bücher, Bewertungen, Notizen, Lesefortschritt und Lesesitzungen. Einen laufenden Sync zwischen Android und iPhone gibt es nicht. Ein Backup vom iPhone übernimmst du im Tab „Optionen“. Ist auf dem Smartphone die Android-Sicherung eingeschaltet, ist BookSafe darin enthalten. Über „Daten-Export“ sicherst du die Bücher als CSV oder PDF. In der Detailansicht bearbeitest du Cover, Titel, Beschreibung und die weiteren Felder.</p>
+    <p><a href="/supportandroid/">BookSafe für Android</a> beschreibt als Mitteilungen die Erscheinungs-Erinnerungen. Sie werden lokal auf dem Gerät geplant. Damit sie nach einem Neustart erhalten bleiben, darf die App beim Gerätestart kurz laufen. Zu Widgets, zur Apple Watch und zu einer laufenden Lesesitzung in der Benachrichtigungsleiste sagt die Seite nichts. Zur Lese-Challenge, zum Jahresziel und zu Stempeln ebenfalls nicht.</p>
+
+    <h3>Kurz zusammengefasst</h3>
+    <ul>
+      <li>Status „Ungelesen“ für den Stapel, „Am Lesen“, wenn du anfängst. Im Buchdetail siehst du, seit wie vielen Tagen ein Buch auf dem SuB liegt.</li>
+      <li>Eine eigene Liste wie „Herbstbücher“ oder „Urlaub 2027“ ist die Auswahl. „Filter nach eigenen Listen“ zeigt die Zahl der Bücher.</li>
+      <li>Die Lesesitzung bleibt, wenn du die App schließt. Als Live-Aktivität steht sie auf dem Sperrbildschirm, auf der Apple Watch startet sie aus der Am-Lesen-Liste.</li>
+      <li>Die Lese-Challenge zählt beendete Bücher. Einzelheiten stehen im Ratgeber <a href="../leseziel/">Leseziel fürs neue Jahr</a>.</li>
+      <li>„Abgebrochen“ nimmt das Buch aus „Am Lesen“ und zählt es nicht als gelesen.</li>
+      <li>Was du noch nicht hast, bleibt auf der Wunschliste. Doppelte Bücher erkennt BookSafe, bevor sie in der Bibliothek landen.</li>
+      <li>Auf Android bleibt die Bibliothek auf dem Gerät, ohne Sync mit dem iPhone. Zu Widgets, zur Apple Watch, zu einer Sitzung in der Benachrichtigungsleiste, zur Lese-Challenge, zum Jahresziel und zu Stempeln sagt <a href="/supportandroid/">BookSafe für Android</a> nichts.</li>
+    </ul>
 """,
     },
     {
