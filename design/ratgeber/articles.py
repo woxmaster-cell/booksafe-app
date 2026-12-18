@@ -57,6 +57,17 @@ dort, wo die Seiten sie so benennen. Auf Android nur, was supportandroid
 nennt. Kein Satz, der Jahresrückblick, Jahresziel, Lese-Challenge oder
 Stempel für Android behauptet. Sagt die Android-Seite dazu nichts, sagt
 der Artikel das so.
+
+Buchreihe Reihenfolge, Ausbau (18.12.2026): dateModified 2026-12-18,
+datePublished bleibt 2026-10-19. Belege nur aus index.html, neu-in-1-*,
+versionen/index.html, presse/index.html, support/index.html,
+supportandroid/index.html und den Ratgebern. Die Website nennt 1.17 als
+aktuelle Version. Schritte für iPhone und iPad; versionen/ und neu-in-*
+beschreiben iPhone, iPad und Apple Watch. Auf Android nur, was
+supportandroid nennt. Kein Satz, der Reihen-Spezialfunktionen,
+Jahresrückblick, Jahresziel, Lese-Challenge, Stempel, Widgets oder die
+Apple Watch für Android behauptet. Sagt die Android-Seite dazu nichts,
+sagt der Artikel das so.
 """
 import datetime
 
@@ -98,12 +109,14 @@ ARTICLES = [
     {
         "slug": "buchreihe-reihenfolge",
         "title": "Buchreihen in der richtigen Reihenfolge lesen | BookSafe",
-        "description": "Welcher Band kommt als Nächstes? So findest du die Reihenfolge einer Buchreihe heraus, erkennst fehlende Bände und behältst lange Reihen im Überblick.",
+        "description": "Buchreihen in der richtigen Reihenfolge lesen: Reihe und Band aus den Katalogen oder von Hand, „Band 8,5“, fehlende Bände, seit 1.9 eigenes Bild je Reihe.",
         "h1": "Buchreihen in der richtigen Reihenfolge lesen",
         "sub": "Welcher Band kommt als Nächstes, und welcher fehlt noch im Regal?",
         "teaser": "Bandnummern finden, fehlende Bände erkennen und lange Reihen im Überblick behalten.",
+        "modified": datetime.date(2026, 12, 18),
         "body": """
     <p class="lead">Bei Reihen entscheidet die Reihenfolge, ob die Geschichte aufgeht. Gleichzeitig steht die Bandnummer oft nur klein auf dem Buchrücken oder gar nicht, und deutsche Ausgaben erscheinen manchmal in anderer Reihenfolge als die Originale.</p>
+    <p>Die Schritte unten beschreiben die App für iPhone und iPad. Die Beschreibungen der Versionen gelten für iPhone, iPad und Apple Watch. Was <a href="/supportandroid/">BookSafe für Android</a> zur Bibliothek und zu den Mitteilungen nennt, steht im Abschnitt „Auf Android“.</p>
 
     <h3>Wo die Bandnummer steht</h3>
     <ul>
@@ -113,16 +126,43 @@ ARTICLES = [
     </ul>
     <p>Achtung bei Übersetzungen: Manchmal erscheint ein Band auf Deutsch später oder wird ganz ausgelassen. Im Zweifel gilt die Reihenfolge der deutschen Ausgabe, wenn du auf Deutsch liest.</p>
 
-    <h3>Die Reihe auf einen Blick</h3>
-    <p>BookSafe übernimmt Reihe und Band beim Erfassen aus den Bibliothekskatalogen, soweit diese sie kennen; sonst trägst du beides selbst ein. Die Reihenansicht sortiert deine Bände nach Nummer, und unter <strong>„Weitere Bände der Reihe“</strong> siehst du, welche Bände du noch nicht hast. Ein Tipp darauf öffnet „Buch hinzufügen“ mit den Angaben des Bands, dort kannst du ihn gleich auf die Wunschliste setzen.</p>
-    <p>Wer viele Reihen besitzt, kann sie in der Bibliothek bündeln: Dann steht jede Reihe als ein Eintrag in der Liste statt als viele einzelne Bücher.</p>
-    {SHOT:de-detail|Buchdetail in BookSafe mit Lesestatus, Bewertung und Standort|Buchdetail}
+    <h3>Reihe und Band beim Erfassen</h3>
+    <p>BookSafe erkennt Buchreihen und Bandnummern aus mehreren Bibliothekskatalogen, darunter die Deutsche Nationalbibliothek. Wie ein Buch in die Bibliothek kommt, per ISBN oder von Hand, steht im Ratgeber <a href="../buecher-erfassen/">Eigene Bücher erfassen</a>. Suchst du in „Buch hinzufügen“ nach einem Reihennamen, findet die Titelsuche die deutschen Bände, auch wenn sie eigene Episodentitel tragen.</p>
+    <p>Eine Katalogangabe wie „Robert Langdon ; 1“ wird als Reihe mit Band erkannt. Gesamtausgaben erkennt BookSafe auch dann, wenn die Reihe in deiner Bibliothek anders geschrieben ist. Trägt die gedruckte Ausgabe keine Reihen-Angabe, übernimmt BookSafe sie von der E-Book- oder Hörbuch-Ausgabe, inklusive Bandnummer.</p>
+    <p>Kennst du die Nummer selbst, trägst du sie ein. Beim Anlegen stehen unter „Reihe“ der Band und „Bände gesamt“. „Bände gesamt“ änderst du auch im Reihen-Blatt des Buchdetails. Was du selbst einträgst, überschreibt die Automatik nicht. Sonderbände mit halber Bandnummer, Zwischenbände wie „Band 8,5“, werden beim Scannen erkannt, als „8,5 von 9“ angezeigt, sauber einsortiert und lassen sich von Hand eingeben.</p>
+    <p>Eine Sammelbox wird als Box angelegt statt als Band 1. Spin-offs landen in ihrer eigenen Reihe. „Daten bereinigen“ in den Einstellungen korrigiert die Reihe bereits gespeicherter Bücher. Die falsche Ausgabe, etwa das E-Book statt des Taschenbuchs, tauschst du unter „Weitere Aktionen → Ausgabe wechseln“. Das geht bei Büchern einer Reihe. Was erhalten bleibt, steht im Ratgeber <a href="../buecher-erfassen/">Eigene Bücher erfassen</a>.</p>
+
+    <h3>Die Reihe als ein Eintrag</h3>
+    <p>Unter <strong>Einstellungen → Darstellung → „Reihen bündeln“</strong> steht jede Reihe ab zwei Büchern als ein Eintrag in der Bibliothek, mit Cover und der Zahl der Bücher, in der Liste und im Raster. Ein Tipp öffnet die Reihe mit allen Bänden. In der Suche siehst du weiterhin die einzelnen Bücher. Der Schalter ist zu Beginn aus und ändert an der Bibliothek selbst nichts.</p>
+    <p>Ein Tipp auf „Reihe“ öffnet die Reihenansicht, auch aus „Heute“ oder der Statistik. Dort öffnet ein Tipp auf einen Band das Buch.</p>
+    {SHOT:de-detail|Buchdetail in BookSafe mit Reiheninformation|Buchdetail mit Reihe und Band}
+
+    <h3>Fehlende Bände und die Wunschliste</h3>
+    <p>Unter <strong>„Weitere Bände der Reihe“</strong> siehst du, welche Bände du noch nicht hast. Die Anzeige zeigt nur Ausgaben in der Sprache deines Geräts, mit der richtigen Bandnummer und dem passenden Cover je Band. Einen fehlenden Band fügst du mit einem Tipp hinzu. Im Reihenscreen wählst du je Band die Ausgabe: gebunden, Taschenbuch, E-Book oder Hörbuch, jede mit eigenem Cover. „Weitere Bände suchen“ findet weitere Bände. Ein hinzugefügter Band verschwindet aus den Vorschlägen und übernimmt Reihe und Bandnummer.</p>
+    <p>In der Reihe trennt die Kopfzeile deinen Bestand von der Wunschliste. Bände auf der Wunschliste tragen das lila „W“. Einen angekündigten Folgeband setzt du auf die Wunschliste, per ISBN-Scan oder über die Titelsuche. Was du noch nicht in der Hand hast, bleibt dort. Unter jedem Erscheinungsdatum steht die Sprache der Ausgabe, also ob es die deutsche Übersetzung oder das Original ist.</p>
+    <p>Kennt die Deutsche Nationalbibliothek nur den Erscheinungsmonat, zeigt BookSafe den Monat statt nur des Jahres, etwa „Januar 2027“ statt „2027“. Countdown und das Feuerwerk am Erscheinungstag gibt es erst, wenn der genaue Tag bekannt ist. Dafür tippst du im Buch auf „Tag eintragen, dann erinnern wir dich“. Wie du den Termin auf der Wunschliste festhältst, steht im Ratgeber <a href="../neuerscheinungen-nicht-verpassen/">Neuerscheinungen nicht verpassen</a>. Nimmst du das Buch von der Wunschliste, wählst du „Gekauft“ oder „Ausgeliehen“.</p>
+    <p>Hast du einen Band bestellt, trägst du im Buch den Liefertermin ein. Die Wunschliste zählt bis zur Lieferung herunter, „Heute“ und der Kalender zeigen den Termin, und am Liefertag fragt BookSafe, ob das Buch angekommen ist. Mit „Ja, angekommen“ wandert es in die Bibliothek.</p>
+
+    <h3>Ungelesene Reihen und Leihbücher</h3>
+    <p>Liegt eine Reihe ungelesen im Regal, kommt es auf die Folge. Den Band, den du gerade liest, setzt du auf „Am Lesen“, ein Hörbuch auf „Am Hören“. Die späteren Bände lässt du auf „Ungelesen“, bis du sie liest. Den Stapel behandelst du im Ratgeber <a href="../sub-abbauen/">SuB abbauen</a>.</p>
+    <p>Leihst du mehrere Bände, bleiben Rückgabe und Lesefolge zwei Dinge. Den Besitz stellst du auf „Ausgeliehen“ und trägst das Rückgabedatum ein. Sortierst du nach Status, steht das ungelesene Leihbuch mit dem nächsten Rückgabedatum oben. Du liest nach der Bandnummer weiter, auch wenn ein späterer Band früher zurückmuss. Die Rückgabe steht im Ratgeber <a href="../buecherei-leihfristen/">Bücherei-Bücher rechtzeitig zurückgeben</a>.</p>
+
+    <h3>Ein eigenes Bild je Reihe</h3>
+    <p>Seit BookSafe 1.9 kann die Kachel einer gebündelten Reihe ein eigenes <strong>Reihenbild</strong> zeigen, statt des Farbverlaufs. Halte die Reihen-Kachel gedrückt oder öffne das Menü in der Reihe. Du wählst ein Foto aus deiner Fotobibliothek, fotografierst ein Bild oder nimmst das Cover eines Bandes. Der Reihenname steht weiter gut lesbar darüber. Das Reihenbild gilt auf dem jeweiligen Gerät und reist im Bibliotheks-Backup mit.</p>
+
+    <h3>Auf Android</h3>
+    <p>Auf Android wird die Bibliothek nur auf dem Gerät gespeichert. Dazu gehören Bücher, Bewertungen, Notizen, Lesefortschritt und Lesesitzungen. Einen laufenden Sync zwischen Android und iPhone gibt es nicht. Ein Backup vom iPhone übernimmst du im Tab „Optionen“. Ist auf dem Smartphone die Android-Sicherung eingeschaltet, ist BookSafe darin enthalten. Über „Daten-Export“ sicherst du die Bücher als CSV oder PDF. In der Detailansicht bearbeitest du Cover, Titel, Beschreibung und die weiteren Felder.</p>
+    <p><a href="/supportandroid/">BookSafe für Android</a> beschreibt als Mitteilungen die Erscheinungs-Erinnerungen. Sie werden lokal auf dem Gerät geplant. Damit sie nach einem Neustart erhalten bleiben, darf die App beim Gerätestart kurz laufen. Zu „Reihen bündeln“, zu „Weitere Bände der Reihe“, zu Sonderbänden wie „Band 8,5“, zum Reihenbild, zu „Bestellt“ und zum Feuerwerk sagt die Seite nichts. Zu Widgets, zur Apple Watch, zum Jahresrückblick, zum Jahresziel, zur Lese-Challenge und zu Stempeln ebenfalls nicht.</p>
 
     <h3>Kurz zusammengefasst</h3>
     <ul>
-      <li>Die Bandnummer gleich beim Erfassen mitspeichern, nicht später nachsuchen.</li>
-      <li>Bei Übersetzungen auf die Reihenfolge der deutschen Ausgabe achten.</li>
-      <li>Fehlende Bände auf die Wunschliste setzen, dann verpasst du auch neue.</li>
+      <li>Reihe und Band kommen aus den Katalogen oder von Hand. „Band 8,5“ wird als „8,5 von 9“ angezeigt.</li>
+      <li>„Reihen bündeln“ macht aus jeder Reihe ab zwei Büchern einen Eintrag. Ein Tipp öffnet die Bände.</li>
+      <li>Unter „Weitere Bände der Reihe“ siehst du die Lücken und fügst einen Band in der gewünschten Ausgabe hinzu. Wunschlisten-Bände tragen das lila „W“.</li>
+      <li>Angekündigte Folgebände setzt du auf die Wunschliste. Den genauen Tag trägst du selbst ein, dazu <a href="../neuerscheinungen-nicht-verpassen/">Neuerscheinungen nicht verpassen</a>.</li>
+      <li>Ungelesene Bände bleiben „Ungelesen“, dazu <a href="../sub-abbauen/">SuB abbauen</a>. Leihfristen stehen im Ratgeber <a href="../buecherei-leihfristen/">Bücherei-Bücher rechtzeitig zurückgeben</a>.</li>
+      <li>Seit 1.9 hat eine gebündelte Reihe auf Wunsch ein eigenes Bild. Es gilt auf dem Gerät und reist im Bibliotheks-Backup mit.</li>
+      <li>Auf Android bleibt die Bibliothek auf dem Gerät, ohne Sync mit dem iPhone. Zu den Reihen-Funktionen dieser Seite, zu Widgets, zur Apple Watch, zum Jahresrückblick, zum Jahresziel, zur Lese-Challenge und zu Stempeln sagt <a href="/supportandroid/">BookSafe für Android</a> nichts.</li>
     </ul>
 """,
     },
