@@ -314,8 +314,12 @@ def build():
         # Englisch ist eine statische Seite, kein zweiter Lauf dieses Generators.
         # Hier nur das hreflang-Paar, damit ein Neuaufbau es nicht wieder löscht.
         alternates = ""
-        if a["slug"] == "lesejahr-rueckblick":
-            en_url = "https://booksafe.app/en/guide/reading-year-review/"
+        en_guides = {
+            "lesejahr-rueckblick": "https://booksafe.app/en/guide/reading-year-review/",
+            "buecher-erfassen": "https://booksafe.app/en/guide/catalog-books/",
+        }
+        if a["slug"] in en_guides:
+            en_url = en_guides[a["slug"]]
             alternates = (
                 f'<link rel="alternate" hreflang="en" href="{en_url}">\n'
                 f'<link rel="alternate" hreflang="de" href="{url}">\n'

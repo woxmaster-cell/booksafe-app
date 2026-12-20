@@ -22,6 +22,10 @@ Die englische Fassung (12.12.2026) ist die statische Seite
 en/guide/reading-year-review/index.html. Dieser Generator schreibt sie nicht.
 Er setzt im deutschen Artikel nur die hreflang-Zeilen.
 
+Die englische Fassung von „Bücher erfassen“ (20.12.2026) ist die statische
+Seite en/guide/catalog-books/index.html. Dieser Generator schreibt sie nicht.
+Er setzt im deutschen Artikel nur die hreflang-Zeilen.
+
 Leseziel (13.12.2026): index.html (Heute-Tab mit Jahresziel, Spruch des Tages,
 iPad-Karten, iPhone-Duo-Alt mit Lese-Challenge, Statistiken und Lesestreak,
 jährliche Lese-Challenge mit eigenem Ziel, Kennzahlen des Rückblicks),
