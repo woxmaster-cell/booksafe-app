@@ -50,7 +50,18 @@
   </url>
   <url>
     <loc>https://booksafe.app/ratgeber/buecher-erfassen/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/ratgeber/buecher-erfassen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/guide/catalog-books/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/ratgeber/buecher-erfassen/"/>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://booksafe.app/en/guide/catalog-books/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/ratgeber/buecher-erfassen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/guide/catalog-books/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/ratgeber/buecher-erfassen/"/>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

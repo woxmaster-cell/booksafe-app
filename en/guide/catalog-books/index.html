@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2C4B6B">
+<title>Scan books by ISBN: catalog your own library | BookSafe</title>
+<meta name="description" content="Scan books by ISBN: barcode or printed number, title search, shelf location, CSV import with ratings and notes, export as CSV or PDF.">
+<meta property="og:title" content="Scan books by ISBN: catalog your own library | BookSafe">
+<meta property="og:description" content="Scan books by ISBN: barcode or printed number, title search, shelf location, CSV import with ratings and notes, export as CSV or PDF.">
+<meta property="og:image" content="https://booksafe.app/assets/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BookSafe — Your library belongs to you.">
+<meta property="og:url" content="https://booksafe.app/en/guide/catalog-books/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="BookSafe">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Scan books by ISBN: catalog your own library | BookSafe">
+<meta name="twitter:description" content="Scan books by ISBN: barcode or printed number, title search, shelf location, CSV import with ratings and notes, export as CSV or PDF.">
+<meta name="twitter:image" content="https://booksafe.app/assets/og-en.jpg">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<meta name="apple-itunes-app" content="app-id=6779730178">
+<link rel="canonical" href="https://booksafe.app/en/guide/catalog-books/">
+<link rel="alternate" hreflang="en" href="https://booksafe.app/en/guide/catalog-books/">
+<link rel="alternate" hreflang="de" href="https://booksafe.app/ratgeber/buecher-erfassen/">
+<link rel="alternate" hreflang="x-default" href="https://booksafe.app/ratgeber/buecher-erfassen/">
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/fonts.css">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Catalog your own books: the library by ISBN scan",
+    "description": "Scan books by ISBN: barcode or printed number, title search, shelf location, CSV import with ratings and notes, export as CSV or PDF.",
+    "inLanguage": "en",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
+    "author": {
+      "@type": "Organization",
+      "name": "Sisofa",
+      "url": "https://booksafe.app/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Sisofa",
+      "url": "https://booksafe.app/"
+    },
+    "mainEntityOfPage": "https://booksafe.app/en/guide/catalog-books/",
+    "image": "https://booksafe.app/assets/og-en.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "BookSafe",
+        "item": "https://booksafe.app/en/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Catalog your own books: the library by ISBN scan",
+        "item": "https://booksafe.app/en/guide/catalog-books/"
+      }
+    ]
+  }
+]
+</script>
+<style>
+  :root {
+    --navy: var(--brand-navy);
+    --navy-2: var(--brand-navy-light);
+    --gold: var(--brand-gold);
+    --gold-deep: var(--brand-gold-deep);
+    --bg: var(--web-light-bg);
+    --panel: var(--web-light-panel);
+    --text: var(--web-light-text);
+    --muted: var(--web-light-muted);
+    --hairline: var(--web-light-hairline);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: var(--web-dark-bg);
+      --panel: var(--web-dark-panel);
+      --text: var(--web-dark-text);
+      --muted: var(--web-dark-muted);
+      --gold-deep: var(--brand-gold);
+      --hairline: var(--web-dark-hairline);
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--gold-deep); }
+  header {
+    position: relative;
+    background: linear-gradient(180deg, var(--navy-2) 0%, var(--navy) 100%);
+    color: var(--web-hero-text);
+    text-align: center;
+    padding: 44px 24px 48px;
+  }
+  .lang-switch {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    font-size: 14px;
+    color: var(--web-hero-text-subtle);
+    text-decoration: none;
+    border: 1px solid var(--web-hero-pill-stroke);
+    border-radius: var(--radius-pill);
+    padding: 5px 14px;
+  }
+  .lang-switch:hover { background: var(--web-hero-pill-hover-fill); }
+  header .icon { width: 64px; height: 64px; border-radius: 15px; margin: 0 auto 16px; display: block; box-shadow: 0 8px 22px var(--web-hero-icon-shadow); }
+  header .kicker { color: var(--gold); font-weight: 700; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; }
+  header h1 { font-size: 28px; letter-spacing: -0.02em; max-width: 720px; margin: 6px auto 0; line-height: 1.25; }
+  header .sub { color: var(--web-hero-text-faint); margin: 8px auto 0; max-width: 620px; }
+  header nav { margin-top: 14px; font-size: 14px; }
+  header nav a { color: var(--gold); text-decoration: none; font-weight: 600; margin: 0 8px; }
+  header nav a:hover { text-decoration: underline; }
+  main { max-width: 720px; margin: 0 auto; padding: 36px 20px 24px; }
+  section.card {
+    background: var(--panel);
+    border: 1px solid var(--hairline);
+    border-radius: 16px;
+    padding: 24px 26px;
+    margin-bottom: 24px;
+  }
+  h1, h2 { font-family: var(--font-display); letter-spacing: -0.02em; }
+  h2 { font-size: 21px; margin-bottom: 6px; }
+  h3 { font-size: 17px; margin: 22px 0 4px; }
+  p + p, ul + p, p + ul { margin-top: 10px; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 6px; }
+  .lead { font-size: 17.5px; }
+  .note { color: var(--muted); font-size: 14.5px; margin-top: 12px; }
+  .meta { color: var(--muted); font-size: 13.5px; margin-top: 14px; }
+  figure.shot { margin: 18px auto 4px; max-width: 220px; }
+  figure.shot img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--hairline); }
+  figure.shot figcaption { margin-top: 8px; font-size: 13.5px; color: var(--muted); text-align: center; }
+  picture { display: contents; }
+  .cta p { margin-bottom: 4px; }
+  .store { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 14px; }
+  .store img { height: 48px; width: auto; display: block; }
+  .store img.play-badge { height: 63px; }
+  footer {
+    border-top: 1px solid var(--hairline);
+    padding: 36px 24px 48px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  footer nav { margin-bottom: 12px; }
+  footer nav a { margin: 0 12px; text-decoration: none; font-weight: 600; }
+  footer nav a:hover { text-decoration: underline; }
+  :focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+  header :focus-visible { outline-color: var(--gold); }
+  @media (prefers-color-scheme: dark) {
+    :focus-visible { outline-color: var(--gold); }
+  }
+  @media (max-width: 520px) {
+    header { padding: 38px 20px 42px; }
+    header h1 { font-size: 24px; }
+    section.card { padding: 20px 18px; }
+    .lang-switch { font-size: 13px; padding: 4px 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="lang-switch" href="../../../ratgeber/buecher-erfassen/" hreflang="de" lang="de">Deutsch</a>
+  <picture><source srcset="../../../assets/app-icon.webp" type="image/webp"><img class="icon" src="../../../assets/app-icon.png" alt="BookSafe app icon" width="64" height="64"></picture>
+  <p class="kicker">Guide</p>
+  <h1>Catalog your own books: the library by ISBN scan</h1>
+  <p class="sub">From the shelf into the app, one book at a time or all at once.</p>
+  <nav><a href="../../">Home</a></nav>
+</header>
+
+<main>
+  <section class="card">
+
+    <p class="lead">A list of your own books pays off: you don’t buy the same title twice, you find books on the shelf again, and the list reminds you which library books have to go back.</p>
+    <p>The steps below describe the app for iPhone and iPad. On Android you tap “+” and scan the ISBN barcode — title, author, cover and description are loaded — or you add the book by hand. You edit the cover, title, description and every other field in the detail view. What is different there is in the section “On Android” and on the page <a href="../../supportandroid/">BookSafe for Android</a>.</p>
+
+    <h3>The ISBN is the key</h3>
+    <p>The ISBN sits as a barcode on the back. In “Add Book”, ISBN entry and the scanner sit right at the top; the rest fills in automatically. You tap “+” and hold the camera on the code. Title, author, cover and description load automatically. Publisher, genre and release date come from several book databases as well.</p>
+    <p>If the barcode is damaged, covered or missing, the scanner reads the printed ISBN on the cover or in the imprint in the same pass. A recognised number is taken over only if its check digit is valid. If several possible numbers are on the page, the scanner asks instead of guessing.</p>
+    <p>BookSafe catches duplicate books before they reach the library. If an ISBN turns up nothing, you go straight to the title search. English-language ISBNs are searched in additional catalogues.</p>
+    <p>The German National Library is one of those catalogues. If its catalogue is disrupted, BookSafe switches to a second data format. If the library doesn’t respond at all, the app says so instead of claiming the book isn’t in any catalogue. When you add a book by ISBN and in “Search book data again”, it also tells you when there is no answer just then. Title and author search show a notice instead of “No results”, even when only English editions were found and German ones may be missing. German editions from British publishers are found by ISBN.</p>
+    <figure class="shot"><picture><source srcset="../../../assets/en-library.webp" type="image/webp"><img src="../../../assets/en-library.jpg" alt="Library in BookSafe with covers, authors and reading status" loading="lazy" width="720" height="1564"></picture><figcaption>The library</figcaption></figure>
+
+    <h3>When the number isn’t enough</h3>
+    <p>Older books without an ISBN you find through the title search. In “Add Book” you tap the magnifier. The results list shows editions one by one, as hardcover, paperback, e-book or audiobook, with year and format. The magnifier next to the author field finds that author’s books and fills in the chosen result with all its data. If you search for a series name, BookSafe finds the volumes even when each one carries its own episode title.</p>
+    <p>You can also add a book by hand. If a title or author is still missing, “Add Book” tells you what’s missing. Not every book is listed in all databases. You edit the cover, title, description and the other fields in the detail view. For anthologies and collections without an author in the catalogue, BookSafe takes the editor as author.</p>
+    <p>Under “More Details” you enter publisher, release date, first published, original title, translation, languages and description while adding the book. Automatic updates never overwrite what you entered yourself or changed by hand.</p>
+    <p>You pick the cover in “Add Book” straight away, from your photo library or photographed on the spot. When you take a photo, BookSafe crops the cover. In the book details, both work under “Change cover”. A cover you picked yourself stays your pick.</p>
+
+    <h3>Save the location as you go</h3>
+    <p>In the book detail and when adding a book, you record where a printed book lives: a place you name yourself, like “Living room bookcase”, and, if you like, a shelf. Places and shelves you have used before are offered for selection. Library search finds books by their location, too. If an imported file includes location details, BookSafe carries them over.</p>
+    <p>In the section “Location &amp; my lists” you put the book on a list you name yourself, such as “Autumn reads” or “Holiday 2027”. That works in the book detail and already when adding a book. A book can be in several lists.</p>
+    <figure class="shot"><picture><source srcset="../../../assets/en-detail.webp" type="image/webp"><img src="../../../assets/en-detail.jpg" alt="Book detail in BookSafe with location and my lists" loading="lazy" width="720" height="1564"></picture><figcaption>Book detail with location and my lists</figcaption></figure>
+
+    <h3>Already have a list somewhere else?</h3>
+    <p>If you have kept your books in another book app so far, you export a CSV file there and import it in BookSafe. The import brings over each book’s rating, reading status, reading dates, shelves or tags, review and notes, series and volume, format and loan. A file with ISBNs only works as well: if the file holds only the ISBN, the online search fills in title, cover and the other book details. Books without an ISBN come along too.</p>
+    <p>Anything BookSafe doesn’t know itself, such as purchase details, goes into a separate block in the book’s note. A rating on a ten-point scale is converted to five stars. Leading zeros that were lost when the file was edited are repaired by BookSafe. The import recognises another file format, reads more date formats and takes over the storage place as location.</p>
+    <p>In Settings under “Data Import”, BookSafe also recognises CSV catalogs from e-book library software, including books without an ISBN. Title and author stay the way you keep them there.</p>
+    <p>You deal with the unread pile in the guide <a href="../../../ratgeber/sub-abbauen/" hreflang="de" lang="de">Shrink the unread pile (Deutsch)</a>, and with returns in the guide <a href="../../../ratgeber/buecherei-leihfristen/" hreflang="de" lang="de">Return library books on time (Deutsch)</a>.</p>
+
+    <h3>Series and edition when you catalog</h3>
+    <p>BookSafe identifies book series and volume numbers from several library catalogues, including the German National Library. Special volumes such as “book 8.5” are recognised when scanning, shown for example as “8.5 of 9”, and can be entered by hand. Under “Series” you enter the volume and “Total volumes” when adding a book. Automatic updates never overwrite what you entered yourself. An ISBN that belongs to a box set is added as the box instead of as volume 1.</p>
+    <p>The wrong edition, say the e-book instead of the paperback, you swap in the book detail under “More actions → Change Edition”. A preview shows what will change first. Reading status, rating, notes, reading sessions, location and your lists stay, and so does a cover photo of your own unless you choose the new cover. The feature is available for books in a series. How the volumes sit in the right order is in the guide <a href="../../../ratgeber/buchreihe-reihenfolge/" hreflang="de" lang="de">Read a series in the right order (Deutsch)</a>.</p>
+
+    <h3>Keep your own data safe</h3>
+    <p>BookSafe needs no account. Your library lives on the device. On iPhone and iPad it syncs through your private iCloud, through Apple’s CloudKit, if you’re signed in with the same Apple ID on both devices and iCloud is enabled for BookSafe. You can see the status in the app’s settings. To turn sync off, use iOS Settings. The app also works without iCloud and offline. On the iPhone the library is included in the iPhone backup as well. iCloud exists only on iPhone and iPad.</p>
+    <p>The CSV export includes your impression, custom lists, location and loans. BookSafe recognises its own export file when you import it again. The PDF export takes covers from the thumbnails stored on the device, even offline.</p>
+    <p>You can save the library as one file: every book with its data, your reading sessions and the covers you picked from your own photo library. On a new device you choose the file, see a preview and confirm. Restoring only fills gaps and never overwrites anything. Reading progress and reading status are never rolled back.</p>
+    <p>Camera images from a scan are not stored and not transmitted. Details on sync through iCloud are under <a href="../../support/">Support</a>. What applies on Android is in the next section.</p>
+
+    <h3>On Android</h3>
+    <p>On Android the library stays on the device. There is no ongoing sync between Android and iPhone. You import an iPhone backup in the “Options” tab. If Android backup is turned on for your phone, BookSafe is included in it. Export as CSV or PDF works on both: on the iPhone via “Settings → Data Export”, on Android via “Data Export”.</p>
+    <p>For ISBN scanning, text recognition and the cover scanner, BookSafe on Android uses Google’s ML Kit and sends diagnostic data to Google. What goes to Google is on the page <a href="../../supportandroid/">BookSafe for Android</a>.</p>
+
+    <h3>In short</h3>
+    <ul>
+      <li>Scan the barcode or the printed ISBN. Title, author, cover and the other details come from the catalogues.</li>
+      <li>If nothing turns up, search by title or author, or add the book by hand and fill in “More Details”.</li>
+      <li>Enter place and shelf as you go. Search then finds the book by location as well.</li>
+      <li>A CSV brings over rating, reading dates and notes. A file with ISBNs only is enough as well.</li>
+      <li>iCloud exists only on iPhone and iPad. On Android the library stays on the device; an iPhone backup comes in as a file in the “Options” tab.</li>
+      <li>Export as CSV or PDF works on both. On Android the scanner uses Google ML Kit; see <a href="../../supportandroid/">BookSafe for Android</a>.</li>
+    </ul>
+
+    <p class="meta">Sisofa · 20 December 2026</p>
+  </section>
+
+  <section class="card cta">
+    <h2>Try BookSafe</h2>
+    <p>BookSafe is a book manager for iPhone, iPad, Apple Watch and Android, with no account. Free for up to 50 books. BookSafe Pro: €3.99 one-time on the App Store or €3.99 billed via Google Play, in Germany; prices vary by country. No subscription. A purchase applies only on the platform where you bought it.</p>
+    <div class="store">
+      <a href="https://apps.apple.com/app/booksafe/id6779730178?pt=129030960&amp;ct=ios-web-guide-en&amp;mt=8"><img src="../../../assets/badge-en.svg" alt="Download on the App Store" width="144" height="48"></a>
+      <a href="https://play.google.com/store/apps/details?id=de.sisofa.booksafe&amp;referrer=utm_source%3Dguide-en%26utm_medium%3Dweb%26utm_campaign%3Dwebsite"><img class="play-badge" src="../../../assets/google-play-badge-en.png" alt="Get it on Google Play" width="646" height="250"></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <nav>
+    <a href="../../">Home</a>
+    <a href="../../support/">Support</a>
+    <a href="../../supportandroid/">Android</a>
+    <a href="../../../autoren/" hreflang="de" lang="de">Authors (Deutsch)</a>
+    <a href="../../versions/">Versions</a>
+    <a href="../../../ratgeber/buecher-erfassen/" hreflang="de" lang="de">Deutsch</a>
+  </nav>
+  <p>BookSafe · Sisofa · <a href="mailto:kontakt@sisofa.de">kontakt@sisofa.de</a></p>
+  <p>© 2026 Sisofa. Apple, the Apple logo and App Store are trademarks of Apple Inc. Android, Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</footer>
+
+<script>
+(function () {
+  var raw = location.search.charAt(0) === "?" ? location.search.slice(1) : location.search;
+  if (!raw) return;
+  var medium = null, source = null, mediums = 0, sources = 0;
+  var bits = raw.split("&"), i, part, eq, key, val;
+  for (i = 0; i < bits.length; i++) {
+    part = bits[i];
+    if (!part) continue;
+    eq = part.indexOf("=");
+    key = decodeURIComponent((eq < 0 ? part : part.slice(0, eq)).replace(/\+/g, " "));
+    val = decodeURIComponent((eq < 0 ? "" : part.slice(eq + 1)).replace(/\+/g, " "));
+    if (key === "utm_medium") { mediums++; medium = val; }
+    else if (key === "utm_source") { sources++; source = val; }
+  }
+  if (mediums !== 1 || sources !== 1 || medium !== "bio") return;
+  if (source !== "instagram" && source !== "tiktok") return;
+  var ct = "ios-bio-" + source;
+  var referrer = "utm_source%3D" + source + "%26utm_medium%3Dbio%26utm_campaign%3Dbio";
+  var links = document.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com"]');
+  for (i = 0; i < links.length; i++) rewrite(links[i]);
+  function rewrite(link) {
+    var href = link.getAttribute("href") || "";
+    if (href.indexOf("https://apps.apple.com/") === 0) link.setAttribute("href", replaceParam(href, "ct", ct));
+    else if (href.indexOf("https://play.google.com/") === 0) link.setAttribute("href", replaceParam(href, "referrer", referrer));
+  }
+  function replaceParam(href, name, value) {
+    var hash = "", hi = href.indexOf("#");
+    if (hi >= 0) { hash = href.slice(hi); href = href.slice(0, hi); }
+    var qi = href.indexOf("?"), base = qi < 0 ? href : href.slice(0, qi), segs = [], rawSegs, n, found = false;
+    if (qi >= 0) {
+      rawSegs = href.slice(qi + 1).split("&");
+      for (n = 0; n < rawSegs.length; n++) if (rawSegs[n]) segs.push(rawSegs[n]);
+    }
+    for (n = 0; n < segs.length; n++) {
+      if (segs[n].split("=")[0] === name) { segs[n] = name + "=" + value; found = true; }
+    }
+    if (!found) segs.push(name + "=" + value);
+    return base + "?" + segs.join("&") + hash;
+  }
+})();
+</script>
+
+<script data-goatcounter="https://booksafe.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
