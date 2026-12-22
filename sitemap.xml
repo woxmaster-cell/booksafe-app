@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -14,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -27,7 +27,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/presse/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/press/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/presse/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -35,7 +35,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/presse/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/press/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/presse/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -137,7 +137,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/versionen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/versions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/versionen/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -145,8 +145,24 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/versionen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/versions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/versionen/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://booksafe.app/neu-in-1-18/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/neu-in-1-18/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/whats-new-1-18/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/neu-in-1-18/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://booksafe.app/en/whats-new-1-18/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://booksafe.app/neu-in-1-18/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://booksafe.app/en/whats-new-1-18/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://booksafe.app/neu-in-1-18/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://booksafe.app/neu-in-1-17/</loc>

@@ -1,4 +1,4 @@
-"""Erzeugt neu-in-1-17/, en/whats-new-1-17/, neu-in-1-16/, en/whats-new-1-16/, neu-in-1-15/, en/whats-new-1-15/, neu-in-1-14/, en/whats-new-1-14/, neu-in-1-13/, en/whats-new-1-13/, neu-in-1-12/, en/whats-new-1-12/, neu-in-1-11/, en/whats-new-1-11/, neu-in-1-10/, en/whats-new-1-10/, neu-in-1-9/, en/whats-new-1-9/, neu-in-1-8/, en/whats-new-1-8/, versionen/ und en/versions/ der Landingpage.
+"""Erzeugt neu-in-1-18/, en/whats-new-1-18/, neu-in-1-17/, en/whats-new-1-17/, neu-in-1-16/, en/whats-new-1-16/, neu-in-1-15/, en/whats-new-1-15/, neu-in-1-14/, en/whats-new-1-14/, neu-in-1-13/, en/whats-new-1-13/, neu-in-1-12/, en/whats-new-1-12/, neu-in-1-11/, en/whats-new-1-11/, neu-in-1-10/, en/whats-new-1-10/, neu-in-1-9/, en/whats-new-1-9/, neu-in-1-8/, en/whats-new-1-8/, versionen/ und en/versions/ der Landingpage.
 
 Aufruf: python3 -I build_pages.py <landingpage-repo> <asc_notes.json>
 Quelle der Detailseiten 1.2–1.11: deren eigenes <main> (Karten „Neu“/„Verbessert“/„Behoben“).
@@ -19,11 +19,11 @@ EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "Au
              "September", "October", "November", "December"]
 # Store-live-Daten (Produktstatus.md §3)
 RELEASES = {
-    "1.17": (13, 12), "1.16": (3, 12), "1.15": (1, 12), "1.14": (27, 11), "1.13": (22, 11), "1.12": (15, 11), "1.11": (7, 11), "1.10": (3, 11), "1.9": (28, 10), "1.8": (17, 10), "1.7": (12, 10), "1.6": (7, 10), "1.5": (27, 9), "1.4": (25, 9), "1.3": (23, 9),
+    "1.18": (22, 12), "1.17": (13, 12), "1.16": (3, 12), "1.15": (1, 12), "1.14": (27, 11), "1.13": (22, 11), "1.12": (15, 11), "1.11": (7, 11), "1.10": (3, 11), "1.9": (28, 10), "1.8": (17, 10), "1.7": (12, 10), "1.6": (7, 10), "1.5": (27, 9), "1.4": (25, 9), "1.3": (23, 9),
     "1.2": (14, 9), "1.1": (15, 8), "1.0": (6, 8), "0.9": (28, 7), "0.8": (24, 7),
     "0.7": (16, 7), "0.6": (12, 7), "0.5": (7, 7), "0.4": (1, 7),
 }
-DETAIL_PAGES = ["1.16", "1.15", "1.14", "1.13", "1.12", "1.11", "1.10", "1.9", "1.8", "1.7", "1.6", "1.5", "1.4", "1.3", "1.2"]
+DETAIL_PAGES = ["1.17", "1.16", "1.15", "1.14", "1.13", "1.12", "1.11", "1.10", "1.9", "1.8", "1.7", "1.6", "1.5", "1.4", "1.3", "1.2"]
 NOTE_ONLY = ["1.1", "1.0", "0.9", "0.8", "0.7", "0.6", "0.5", "0.4"]
 
 
@@ -1529,6 +1529,123 @@ def build_117(lang):
                 copyright=COPY_PLAY["en"])
 
 
+# ---------------------------------------------------------------- Neu in 1.18
+def build_118(lang):
+    """Texte aus AppStoreConnect.md §2/§3 (Versionshinweise 1.18, freigegeben 21.12.2026) und PlayStore.md
+    `changelog 28` (Android 1.18, freigegeben 21.12.2026). iOS und Android 1.18 seit 22.12.2026 live.
+    Ergänzt: Bedienhinweise und die neuen Tropes (OPT-391/392, AND-OPT-048/049), die in den Store-Texten fehlen.
+    Android (AND-FEAT-067): kein iCloud-Abgleich, kein kleineres Cover, dafür Pfeile zum Verschieben."""
+    if lang == "de":
+        body = f"""
+  <section class="card lead">
+    <h2>Worum es in diesem Update geht</h2>
+    <p>Mit BookSafe 1.18 stellst du dir das Buchdetail selbst zusammen: Du ordnest Abschnitte, blendest aus, was du nicht brauchst, und gibst Büchern, die du gerade liest, eine eigene Reihenfolge.</p>
+    <p>Dieselbe Version 1.18 liegt auch bei Google Play, seit dem 22. Dezember 2026. Widgets und die Uhr gibt es auf Android nicht.</p>
+    <p>Diese Seite beschreibt die Änderungen ausführlicher, als es in die Versionshinweise im App Store passt.</p>
+    <p class="updated">Version 1.18 · im App Store und bei Google Play seit 22. Dezember 2026</p>
+  </section>
+
+  <section class="card">
+    <h2>Neu</h2>
+
+    <h3><span class="num">1</span>Buchdetail anpassen</h3>
+    <p>In den Einstellungen unter „Darstellung“ findest du die neue Seite <strong>„Buchdetail anpassen“</strong>. Dort legst du fest, welche Abschnitte ein Buch zeigt und in welcher Reihenfolge. Einzelne Zeilen unter „Details“, etwa Verlag oder Originaltitel, kannst du ebenfalls ausblenden. Cover, Titel und Autor bleiben immer oben. Auf Android verschiebst du die Abschnitte durch Ziehen oder mit den Pfeilen.</p>
+    <p class="note">Gut zu wissen: Auf iPhone und iPad bleibt ohne eigene Einstellung alles wie bisher, und deine Auswahl gleicht sich über iCloud zwischen deinen Geräten ab. Im Backup ist sie auf allen Plattformen enthalten.</p>
+
+    <h3><span class="num">2</span>Eigene Reihenfolge bei „Am Lesen“</h3>
+    <p>Für Bücher, die du gerade liest oder hörst, kannst du eine eigene Reihenfolge einschalten. Lesesitzungen und Lesefortschritt stehen dann oben, und <strong>„Sitzung eintragen“</strong> rückt nach oben. So kommst du schneller zu deinen Seiten. Auf kleinen iPhones wird das Cover dabei kleiner.</p>
+
+    <h3><span class="num">3</span>Nichts geht verloren</h3>
+    <p>Ausblenden löscht nichts. Am Ende des Buchdetails holt <strong>„Alle Felder zeigen“</strong> alles zurück, was du ausgeblendet hast. Beim nächsten Öffnen gilt wieder deine Auswahl.</p>
+
+    <h3><span class="num">4</span>Neun neue Tropes</h3>
+    <p>Neu zur Auswahl stehen Touch Her and Die, Broken Hero/Heroine, Only Soft for Her, Healing Wounds, Haters to Lovers, He Falls First and Harder, Small Town Romance, Strangers to Lovers und Strong FMC.</p>
+  </section>
+
+  <section class="card">
+    <h2>Verbessert und behoben</h2>
+    <ul>
+      <li>„Fated Soulmates“ und „Grumpy vs Sunshine“ erkennt BookSafe jetzt als Schreibweisen bekannter Tropes.</li>
+      <li>Android: Die englische App zeigt beim Spruch des Tages englische Anführungszeichen.</li>
+    </ul>
+    <p class="note">Dazu viele weitere Detailverbesserungen.</p>
+  </section>
+
+  <section class="card">
+    <h2>Ältere Versionen</h2>
+    <p>Was BookSafe seit Version 0.4 dazugelernt hat — vom Ausleih-Tracker über iCloud-Sync und die Apple Watch bis zu den Farbschemen —, steht gesammelt im Archiv. Die vorige Version, 1.17, steht dort ebenfalls. Zusammen zeigen die Versionen, was die App heute alles kann.</p>
+    <a class="archive-link" href="../versionen/">Zum Archiv der älteren Versionen →</a>
+  </section>
+
+{with_android(lang, good_to_know(lang, 1))}
+"""
+        return page(lang, path="neu-in-1-18/", depth=1,
+                    title="BookSafe — Neu in Version 1.18",
+                    description="Was BookSafe 1.18 neu bringt: Buchdetail anpassen, Abschnitte ordnen und ausblenden, eigene Reihenfolge für Bücher, die du gerade liest, und neue Tropes.",
+                    og_title="BookSafe — Neu in Version 1.18",
+                    og_desc="Stell dein Buchdetail selbst zusammen: Abschnitte ordnen und ausblenden, mit eigener Reihenfolge bei „Am Lesen“.",
+                    alternates={"de": "neu-in-1-18/", "en": "en/whats-new-1-18/"},
+                    h1="Neu in Version 1.18",
+                    sub="Im App Store und bei Google Play seit 22. Dezember 2026",
+                    header_links='  <a class="home" href="../">← Zur Startseite</a>',
+                    body=body, extra_css=PLAY_CSS["de"],
+                    copyright=COPY_PLAY["de"])
+    body = f"""
+  <section class="card lead">
+    <h2>What this update is about</h2>
+    <p>With BookSafe 1.18, you build your own book details: reorder sections, hide what you don’t need and give the books you’re currently reading an order of their own.</p>
+    <p>The same version 1.18 has been on Google Play since 22 December 2026. Android has no widgets and no watch.</p>
+    <p>This page describes the changes in more detail than fits into the App Store release notes.</p>
+    <p class="updated">Version 1.18 · on the App Store and Google Play since 22 December 2026</p>
+  </section>
+
+  <section class="card">
+    <h2>New</h2>
+
+    <h3><span class="num">1</span>Customize book details</h3>
+    <p>In Settings under “Appearance”, you’ll find the new page <strong>“Customize book details”</strong>. Choose which sections a book shows and in what order. You can also hide individual rows in “Details”, such as publisher or original title. Cover, title and author always stay at the top. On Android, you move sections by dragging them or with the arrows.</p>
+    <p class="note">Good to know: On iPhone and iPad, everything stays as before without your own settings, and your choice syncs between your devices via iCloud. It’s included in backups on every platform.</p>
+
+    <h3><span class="num">2</span>Separate order for “Reading”</h3>
+    <p>You can turn on a separate order for books you’re currently reading or listening to. Reading sessions and reading progress then come first, and <strong>“Log Session”</strong> moves up, so you get to your pages faster. On small iPhones, the cover gets smaller to make room.</p>
+
+    <h3><span class="num">3</span>Nothing gets lost</h3>
+    <p>Hiding doesn’t delete anything. At the end of the book details, <strong>“Show all fields”</strong> brings back everything you’ve hidden. The next time you open the book, your selection applies again.</p>
+
+    <h3><span class="num">4</span>Nine new tropes</h3>
+    <p>You can now choose Touch Her and Die, Broken Hero/Heroine, Only Soft for Her, Healing Wounds, Haters to Lovers, He Falls First and Harder, Small Town Romance, Strangers to Lovers and Strong FMC.</p>
+  </section>
+
+  <section class="card">
+    <h2>Improved and fixed</h2>
+    <ul>
+      <li>BookSafe now recognizes “Fated Soulmates” and “Grumpy vs Sunshine” as spellings of tropes it already knows.</li>
+      <li>Android: the English app shows English quotation marks in the quote of the day.</li>
+    </ul>
+    <p class="note">Plus many further refinements.</p>
+  </section>
+
+  <section class="card">
+    <h2>Earlier versions</h2>
+    <p>What BookSafe has learned since version 0.4 — from the loan tracker and iCloud sync to the Apple Watch and the color schemes — is collected in the archive. The previous version, 1.17, is there too. Together, the versions show everything the app can do today.</p>
+    <a class="archive-link" href="../versions/">To the archive of earlier versions →</a>
+  </section>
+
+{with_android(lang, good_to_know(lang, 2))}
+"""
+    return page(lang, path="en/whats-new-1-18/", depth=2,
+                title="BookSafe — What’s new in version 1.18",
+                description="What BookSafe 1.18 adds: customize book details, reorder and hide sections, a separate order for books you’re currently reading, and new tropes.",
+                og_title="BookSafe — What’s new in version 1.18",
+                og_desc="Build your own book details: reorder and hide sections, with a separate order for the books you’re currently reading.",
+                alternates={"de": "neu-in-1-18/", "en": "en/whats-new-1-18/"},
+                h1="What’s new in version 1.18",
+                sub="On the App Store and Google Play since 22 December 2026",
+                header_links='  <a class="home" href="../">← Back to the home page</a>',
+                body=body, extra_css=PLAY_CSS["en"],
+                copyright=COPY_PLAY["en"])
+
+
 # ---------------------------------------------------------------- Archiv
 def detail_content(lang, v):
     """Lead-Absatz + alle Inhaltskarten außer Lead und „Gut zu wissen“, eine Ebene tiefer."""
@@ -1633,7 +1750,7 @@ def build_archive(lang):
         lead = f"""  <section class="card lead">
     <h2>Was BookSafe alles kann</h2>
     <p>Hier stehen die Neuerungen aller früheren Versionen, von der neuesten zur ältesten. Zusammen zeigen sie, was in BookSafe steckt — vom Scannen und den Reihen über Ausleihen, Wunschliste und Statistik bis zu iCloud-Sync, Apple Watch und den Filmen im Jahresrückblick.</p>
-    <p>Jede Beschreibung gibt den Stand ihrer Version wieder; manches wurde seither weiter ausgebaut. Was die aktuelle Version bringt, steht auf der <a href="../neu-in-1-17/">Seite zu Version 1.17</a>. BookSafe für Android gibt es seit Version 1.12 bei Google Play; Android ist inzwischen ebenfalls bei Version 1.17. Dieses Archiv beschreibt die Versionen für iPhone, iPad und Apple Watch.</p>
+    <p>Jede Beschreibung gibt den Stand ihrer Version wieder; manches wurde seither weiter ausgebaut. Was die aktuelle Version bringt, steht auf der <a href="../neu-in-1-18/">Seite zu Version 1.18</a>. BookSafe für Android gibt es seit Version 1.12 bei Google Play; Android ist inzwischen ebenfalls bei Version 1.18. Dieses Archiv beschreibt die Versionen für iPhone, iPad und Apple Watch.</p>
     <nav class="version-nav" aria-label="Versionen">
 {nav}
     </nav>
@@ -1642,7 +1759,7 @@ def build_archive(lang):
         lead = f"""  <section class="card lead">
     <h2>Everything BookSafe can do</h2>
     <p>Here are the new features of every earlier version, newest first. Together they show what BookSafe has to offer — from scanning and series to loans, wishlist and statistics, all the way to iCloud sync, Apple Watch and the Year in Review films.</p>
-    <p>Each description reflects the state of its version; some things have been developed further since. What the current version brings is on the <a href="../whats-new-1-17/">version 1.17 page</a>. BookSafe for Android has been on Google Play since version 1.12; Android is on version 1.17 as well. This archive describes the versions for iPhone, iPad and Apple Watch.</p>
+    <p>Each description reflects the state of its version; some things have been developed further since. What the current version brings is on the <a href="../whats-new-1-18/">version 1.18 page</a>. BookSafe for Android has been on Google Play since version 1.12; Android is on version 1.18 as well. This archive describes the versions for iPhone, iPad and Apple Watch.</p>
     <nav class="version-nav" aria-label="Versions">
 {nav}
     </nav>
@@ -1659,26 +1776,28 @@ def build_archive(lang):
     body = "\n" + lead + "\n\n" + "\n\n".join(cards) + "\n\n" + store + "\n"
     if de:
         return page(lang, path="versionen/", depth=1, title="BookSafe — Ältere Versionen",
-                    description="Archiv aller früheren BookSafe-Versionen von 0.4 bis 1.16: was jede Version neu gebracht hat — und damit alles, was die App kann.",
+                    description="Archiv aller früheren BookSafe-Versionen von 0.4 bis 1.17: was jede Version neu gebracht hat — und damit alles, was die App kann.",
                     og_title="BookSafe — Ältere Versionen",
-                    og_desc="Alle früheren Versionen im Überblick: Neuerungen, Verbesserungen und Fehlerbehebungen von 0.4 bis 1.16.",
+                    og_desc="Alle früheren Versionen im Überblick: Neuerungen, Verbesserungen und Fehlerbehebungen von 0.4 bis 1.17.",
                     alternates={"de": "versionen/", "en": "en/versions/"},
-                    h1="Ältere Versionen", sub="Alles, was BookSafe von Version 0.4 bis 1.16 dazugelernt hat",
-                    header_links='  <a class="home" href="../neu-in-1-17/">← Neu in Version 1.17</a>',
+                    h1="Ältere Versionen", sub="Alles, was BookSafe von Version 0.4 bis 1.17 dazugelernt hat",
+                    header_links='  <a class="home" href="../neu-in-1-18/">← Neu in Version 1.18</a>',
                     body=body, extra_css=EXTRA_CSS + CSS_110 + CSS_112 + PLAY_CSS["de"],
                     copyright=COPY_PLAY["de"])
     return page(lang, path="en/versions/", depth=2, title="BookSafe — Earlier versions",
-                description="Archive of every earlier BookSafe version from 0.4 to 1.16: what each version added — and with it, everything the app can do.",
+                description="Archive of every earlier BookSafe version from 0.4 to 1.17: what each version added — and with it, everything the app can do.",
                 og_title="BookSafe — Earlier versions",
-                og_desc="All earlier versions at a glance: new features, improvements and fixes from 0.4 to 1.16.",
+                og_desc="All earlier versions at a glance: new features, improvements and fixes from 0.4 to 1.17.",
                 alternates={"de": "versionen/", "en": "en/versions/"},
-                h1="Earlier versions", sub="Everything BookSafe learned from version 0.4 to 1.16",
-                header_links='  <a class="home" href="../whats-new-1-17/">← What’s new in version 1.17</a>',
+                h1="Earlier versions", sub="Everything BookSafe learned from version 0.4 to 1.17",
+                header_links='  <a class="home" href="../whats-new-1-18/">← What’s new in version 1.18</a>',
                 body=body, extra_css=EXTRA_CSS + CSS_110 + CSS_112 + PLAY_CSS["en"],
                 copyright=COPY_PLAY["en"])
 
 
 OUT = {
+    "neu-in-1-18/index.html": build_118("de"),
+    "en/whats-new-1-18/index.html": build_118("en"),
     "neu-in-1-17/index.html": build_117("de"),
     "en/whats-new-1-17/index.html": build_117("en"),
     "neu-in-1-16/index.html": build_116("de"),
