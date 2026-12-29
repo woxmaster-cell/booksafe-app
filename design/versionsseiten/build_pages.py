@@ -19,11 +19,11 @@ EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "Au
              "September", "October", "November", "December"]
 # Store-live-Daten (Produktstatus.md §3)
 RELEASES = {
-    "1.18": (22, 12), "1.17": (13, 12), "1.16": (3, 12), "1.15": (1, 12), "1.14": (27, 11), "1.13": (22, 11), "1.12": (15, 11), "1.11": (7, 11), "1.10": (3, 11), "1.9": (28, 10), "1.8": (17, 10), "1.7": (12, 10), "1.6": (7, 10), "1.5": (27, 9), "1.4": (25, 9), "1.3": (23, 9),
+    "1.19": (29, 12), "1.18": (22, 12), "1.17": (13, 12), "1.16": (3, 12), "1.15": (1, 12), "1.14": (27, 11), "1.13": (22, 11), "1.12": (15, 11), "1.11": (7, 11), "1.10": (3, 11), "1.9": (28, 10), "1.8": (17, 10), "1.7": (12, 10), "1.6": (7, 10), "1.5": (27, 9), "1.4": (25, 9), "1.3": (23, 9),
     "1.2": (14, 9), "1.1": (15, 8), "1.0": (6, 8), "0.9": (28, 7), "0.8": (24, 7),
     "0.7": (16, 7), "0.6": (12, 7), "0.5": (7, 7), "0.4": (1, 7),
 }
-DETAIL_PAGES = ["1.17", "1.16", "1.15", "1.14", "1.13", "1.12", "1.11", "1.10", "1.9", "1.8", "1.7", "1.6", "1.5", "1.4", "1.3", "1.2"]
+DETAIL_PAGES = ["1.18", "1.17", "1.16", "1.15", "1.14", "1.13", "1.12", "1.11", "1.10", "1.9", "1.8", "1.7", "1.6", "1.5", "1.4", "1.3", "1.2"]
 NOTE_ONLY = ["1.1", "1.0", "0.9", "0.8", "0.7", "0.6", "0.5", "0.4"]
 
 
@@ -1647,17 +1647,12 @@ def build_118(lang):
 
 
 # ---------------------------------------------------------------- Neu in 1.19
-# ENTWURF: Datum erst eintragen, wenn 1.19 in beiden Stores live ist (dann auch RELEASES, Archiv, Startseite,
-# Presse, One-Pager, llms.txt und Sitemap auf 1.19 ziehen).
-DATE_119 = {"de": "[Datum folgt]", "en": "[date to follow]"}
-
-
 def build_119(lang):
     """Texte aus AppStoreConnect.md §2/§3 (Versionshinweise 1.19, freigegeben 27.12.2026) und PlayStore.md
     `changelog 29` (Android 1.19, freigegeben 27.12.2026). Backup zusammenführen ist nur auf Android neu
-    (AND-FEAT-068, auf iOS seit FEAT-237 vorhanden). Karten direkt aus der App gerendert."""
+    (AND-FEAT-068, auf iOS seit FEAT-237 vorhanden). Android live seit 28.12.2026, iOS seit 29.12.2026. Karten direkt aus der App gerendert."""
     up = "../" if lang == "de" else "../../"
-    d = DATE_119[lang]
+    d = date("1.19", lang)
     if lang == "de":
         wonder = card_figure(lang, up, [
             ("leseupdate-wonderland", "Leseupdate im Design Wunderland: Grinsekatze über einem Herz-Ass „Tief im Kaninchenbau“, Fortschritt als rot gemalte Rosen, Bewertungen als Herzen", "Leseupdate"),
@@ -1671,9 +1666,9 @@ def build_119(lang):
   <section class="card lead">
     <h2>Worum es in diesem Update geht</h2>
     <p>BookSafe 1.19 bringt zwei neue Designs zum Teilen: „Wunderland“ mit der Grinsekatze und „Nachtpost“ mit einer Schneeeule. Dazu trägt die App im Winter ein neues Icon, und auf Android führst du ein Backup jetzt mit deiner vorhandenen Bibliothek zusammen.</p>
-    <p>Dieselbe Version 1.19 liegt auch bei Google Play. Widgets und die Uhr gibt es auf Android nicht.</p>
+    <p>Dieselbe Version 1.19 liegt auch bei Google Play, seit dem 28. Dezember 2026. Widgets und die Uhr gibt es auf Android nicht.</p>
     <p>Diese Seite beschreibt die Änderungen ausführlicher, als es in die Versionshinweise im App Store passt.</p>
-    <p class="updated">Version 1.19 · im App Store und bei Google Play seit {d}</p>
+    <p class="updated">Version 1.19 · im App Store seit {d}, bei Google Play seit 28. Dezember 2026</p>
   </section>
 
   <section class="card">
@@ -1711,7 +1706,7 @@ def build_119(lang):
                     og_desc="Zwei neue Teilen-Designs: „Wunderland“ mit Grinsekatze und „Nachtpost“ mit Schneeeule. Dazu ein App-Icon für den Winter.",
                     alternates={"de": "neu-in-1-19/", "en": "en/whats-new-1-19/"},
                     h1="Neu in Version 1.19",
-                    sub=f"Im App Store und bei Google Play seit {d}",
+                    sub=f"Im App Store seit {d}, bei Google Play seit 28. Dezember 2026",
                     header_links='  <a class="home" href="../">← Zur Startseite</a>',
                     body=body, extra_css=CSS_110 + CSS_112 + PLAY_CSS["de"],
                     copyright=COPY_PLAY["de"])
@@ -1727,9 +1722,9 @@ def build_119(lang):
   <section class="card lead">
     <h2>What this update is about</h2>
     <p>BookSafe 1.19 adds two new sharing designs: “Wonderland” with the Cheshire Cat and “Night Mail” with a snowy owl. The app also wears a new icon for winter, and on Android you can now merge a backup with your existing library.</p>
-    <p>The same version 1.19 is on Google Play. Android has no widgets and no watch.</p>
+    <p>The same version 1.19 has been on Google Play since 28 December 2026. Android has no widgets and no watch.</p>
     <p>This page describes the changes in more detail than fits into the App Store release notes.</p>
-    <p class="updated">Version 1.19 · on the App Store and Google Play since {d}</p>
+    <p class="updated">Version 1.19 · on the App Store since {d}, on Google Play since 28 December 2026</p>
   </section>
 
   <section class="card">
@@ -1767,7 +1762,7 @@ def build_119(lang):
                 og_desc="Two new sharing designs: “Wonderland” with the Cheshire Cat and “Night Mail” with a snowy owl. Plus an app icon for winter.",
                 alternates={"de": "neu-in-1-19/", "en": "en/whats-new-1-19/"},
                 h1="What’s new in version 1.19",
-                sub=f"On the App Store and Google Play since {d}",
+                sub=f"On the App Store since {d}, on Google Play since 28 December 2026",
                 header_links='  <a class="home" href="../">← Back to the home page</a>',
                 body=body, extra_css=CSS_110 + CSS_112 + PLAY_CSS["en"],
                 copyright=COPY_PLAY["en"])
@@ -1877,7 +1872,7 @@ def build_archive(lang):
         lead = f"""  <section class="card lead">
     <h2>Was BookSafe alles kann</h2>
     <p>Hier stehen die Neuerungen aller früheren Versionen, von der neuesten zur ältesten. Zusammen zeigen sie, was in BookSafe steckt — vom Scannen und den Reihen über Ausleihen, Wunschliste und Statistik bis zu iCloud-Sync, Apple Watch und den Filmen im Jahresrückblick.</p>
-    <p>Jede Beschreibung gibt den Stand ihrer Version wieder; manches wurde seither weiter ausgebaut. Was die aktuelle Version bringt, steht auf der <a href="../neu-in-1-18/">Seite zu Version 1.18</a>. BookSafe für Android gibt es seit Version 1.12 bei Google Play; Android ist inzwischen ebenfalls bei Version 1.18. Dieses Archiv beschreibt die Versionen für iPhone, iPad und Apple Watch.</p>
+    <p>Jede Beschreibung gibt den Stand ihrer Version wieder; manches wurde seither weiter ausgebaut. Was die aktuelle Version bringt, steht auf der <a href="../neu-in-1-19/">Seite zu Version 1.19</a>. BookSafe für Android gibt es seit Version 1.12 bei Google Play; Android ist inzwischen ebenfalls bei Version 1.19. Dieses Archiv beschreibt die Versionen für iPhone, iPad und Apple Watch.</p>
     <nav class="version-nav" aria-label="Versionen">
 {nav}
     </nav>
@@ -1886,7 +1881,7 @@ def build_archive(lang):
         lead = f"""  <section class="card lead">
     <h2>Everything BookSafe can do</h2>
     <p>Here are the new features of every earlier version, newest first. Together they show what BookSafe has to offer — from scanning and series to loans, wishlist and statistics, all the way to iCloud sync, Apple Watch and the Year in Review films.</p>
-    <p>Each description reflects the state of its version; some things have been developed further since. What the current version brings is on the <a href="../whats-new-1-18/">version 1.18 page</a>. BookSafe for Android has been on Google Play since version 1.12; Android is on version 1.18 as well. This archive describes the versions for iPhone, iPad and Apple Watch.</p>
+    <p>Each description reflects the state of its version; some things have been developed further since. What the current version brings is on the <a href="../whats-new-1-19/">version 1.19 page</a>. BookSafe for Android has been on Google Play since version 1.12; Android is on version 1.19 as well. This archive describes the versions for iPhone, iPad and Apple Watch.</p>
     <nav class="version-nav" aria-label="Versions">
 {nav}
     </nav>
@@ -1903,21 +1898,21 @@ def build_archive(lang):
     body = "\n" + lead + "\n\n" + "\n\n".join(cards) + "\n\n" + store + "\n"
     if de:
         return page(lang, path="versionen/", depth=1, title="BookSafe — Ältere Versionen",
-                    description="Archiv aller früheren BookSafe-Versionen von 0.4 bis 1.17: was jede Version neu gebracht hat — und damit alles, was die App kann.",
+                    description="Archiv aller früheren BookSafe-Versionen von 0.4 bis 1.18: was jede Version neu gebracht hat — und damit alles, was die App kann.",
                     og_title="BookSafe — Ältere Versionen",
-                    og_desc="Alle früheren Versionen im Überblick: Neuerungen, Verbesserungen und Fehlerbehebungen von 0.4 bis 1.17.",
+                    og_desc="Alle früheren Versionen im Überblick: Neuerungen, Verbesserungen und Fehlerbehebungen von 0.4 bis 1.18.",
                     alternates={"de": "versionen/", "en": "en/versions/"},
-                    h1="Ältere Versionen", sub="Alles, was BookSafe von Version 0.4 bis 1.17 dazugelernt hat",
-                    header_links='  <a class="home" href="../neu-in-1-18/">← Neu in Version 1.18</a>',
+                    h1="Ältere Versionen", sub="Alles, was BookSafe von Version 0.4 bis 1.18 dazugelernt hat",
+                    header_links='  <a class="home" href="../neu-in-1-19/">← Neu in Version 1.19</a>',
                     body=body, extra_css=EXTRA_CSS + CSS_110 + CSS_112 + PLAY_CSS["de"],
                     copyright=COPY_PLAY["de"])
     return page(lang, path="en/versions/", depth=2, title="BookSafe — Earlier versions",
-                description="Archive of every earlier BookSafe version from 0.4 to 1.17: what each version added — and with it, everything the app can do.",
+                description="Archive of every earlier BookSafe version from 0.4 to 1.18: what each version added — and with it, everything the app can do.",
                 og_title="BookSafe — Earlier versions",
-                og_desc="All earlier versions at a glance: new features, improvements and fixes from 0.4 to 1.17.",
+                og_desc="All earlier versions at a glance: new features, improvements and fixes from 0.4 to 1.18.",
                 alternates={"de": "versionen/", "en": "en/versions/"},
-                h1="Earlier versions", sub="Everything BookSafe learned from version 0.4 to 1.17",
-                header_links='  <a class="home" href="../whats-new-1-18/">← What’s new in version 1.18</a>',
+                h1="Earlier versions", sub="Everything BookSafe learned from version 0.4 to 1.18",
+                header_links='  <a class="home" href="../whats-new-1-19/">← What’s new in version 1.19</a>',
                 body=body, extra_css=EXTRA_CSS + CSS_110 + CSS_112 + PLAY_CSS["en"],
                 copyright=COPY_PLAY["en"])
 
